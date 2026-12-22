@@ -1,0 +1,63 @@
+IF
+Detect([PC])
+Global("DTBANSS","DRTA01",0)
+THEN
+RESPONSE #100
+SetGlobal("DTBANSS","DRTA01",1)
+Continue()
+END
+
+
+IF
+Detect([PC])
+Global("DTBANSS","DRTA01",1)
+Delay(7)
+THEN
+RESPONSE #100
+DisplayStringHead(Myself,@105)
+SetGlobal("DTBANSS","DRTA01",2)
+Continue()
+END
+
+
+IF
+Detect([PC])
+Global("DTBANSS","DRTA01",2)
+THEN
+RESPONSE #100
+SetGlobal("DTBANSS","DRTA01",0)
+Continue()
+END
+
+
+IF
+Detect([PC])
+Global("DTBANSS","DRTA01",3)
+THEN
+RESPONSE #100
+SetGlobal("DTBANSS","DRTA01",4)
+Continue()
+END
+
+
+IF
+Detect([PC])
+Global("DTBANSS","DRTA01",4)
+Delay(7)
+THEN
+RESPONSE #100
+DisplayStringHead(Myself,@106)
+SetGlobal("DTBANSS","DRTA01",5)
+Continue()
+END
+
+
+IF
+Detect([PC])
+Global("DTBANSS","DRTA01",5)
+THEN
+RESPONSE #100
+SetGlobal("DTBANSS","DRTA01",3)
+Continue()
+END
+

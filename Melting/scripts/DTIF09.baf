@@ -1,0 +1,38 @@
+IF
+Clicked([0])
+GlobalLT("dtarea07","drta07",4)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@121)
+END
+
+IF
+Clicked([0])
+Global("dtarea07","drta07",4)
+THEN 
+RESPONSE #100
+SetGlobal("dtarea07","drta07",5)
+DisplayStringHead(Myself,@122)
+END
+
+IF
+Clicked([0])
+Global("dtarea07","drta07",5)
+THEN 
+RESPONSE #100
+SetGlobal("dtarea07","drta07",6)
+ActionOverride(Player1,ApplySpell(Myself,CLERIC_FLAME_STRIKE))
+GiveItemCreate("dtxiazi",Player1,1,0,0)
+DisplayStringHead(Myself,@123)
+END
+
+
+IF
+Clicked([0])
+Global("dtarea07","drta07",6)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@124)
+END
+
+

@@ -1,0 +1,54 @@
+IF
+Global("dthaizi","GLOBAL",0)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dthaizi","GLOBAL",1)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dthaizi","GLOBAL",3)
+Global("dtmuxue","GLOBAL",4)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dthaizi","GLOBAL",4)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dthaizi","GLOBAL",6)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dthaizi","GLOBAL",7)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dthaizi","GLOBAL",9)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dthaizi","GLOBAL",10)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dthaizi","GLOBAL",13)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dthaizi","GLOBAL",14)
+StartDialogueNoSet(Player1)
+Continue()
+END

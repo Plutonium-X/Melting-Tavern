@@ -1,0 +1,10 @@
+IF
+Exists(Player1)
+Global("dtping3","GLOBAL",2)
+Global("dtareashe","AR1106",0)
+THEN
+RESPONSE #100
+SetGlobal("dtareashe","AR1106",1)
+CreateCreature("dtshern",[990.1330],0)
+Continue()
+END

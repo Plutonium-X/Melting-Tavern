@@ -1,0 +1,10 @@
+IF
+Global("dtarea07","drta07",1)
+See(Player1)
+THEN
+RESPONSE #100
+SetGlobal("dtarea07","drta07",2)
+StartDialogueNoSet(Player1)
+Continue()
+END
+

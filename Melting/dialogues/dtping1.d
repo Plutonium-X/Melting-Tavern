@@ -1,0 +1,561 @@
+BEGIN DTPING1
+
+CHAIN IF~Global("dtping1","GLOBAL",0)~THEN DTPING1 HZ0
+	@0
+	END
+	IF ~~ THEN REPLY @1 GOTO HZ1
+	IF ~~ THEN REPLY @2 GOTO HZ1	
+	
+CHAIN DTPING1 HZ1
+	@3
+	END	
+	IF ~~ THEN REPLY @4 GOTO HZ2	
+	IF ~~ THEN REPLY @5 GOTO HZ2	
+
+CHAIN DTPING1 HZ2	
+	@6
+	== DTPING1 @7
+	== DTXUNSH @8
+	== DTPING1 @9	
+	== DTXUNSH @10	
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping1","GLOBAL",1)~
+EXIT	
+
+CHAIN IF~Global("dtping1","GLOBAL",1)~THEN DTPING1 HZ3
+	@11
+	== DTXUNSH @12	
+	== DTPING1 @13	
+	== DTPING1 @14	
+	== DTXUNSH @15		
+	== DTPING1 @16		
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping1","GLOBAL",2)~
+EXIT		
+	
+CHAIN IF~Global("dtping1","GLOBAL",2)~THEN DTPING1 HZ4
+	@17
+	== DTXUNSH @18
+	== DTPING1 @19	
+	== DTXUNSH @20	
+	== DTPING1 @21
+	== DTPING1 @22
+	END	
+	IF ~~ THEN 	
+	DO ~SetGlobal("dtping1","GLOBAL",3)~
+EXIT		
+	
+CHAIN IF~Global("dtping1","GLOBAL",3)~THEN DTPING1 HZ5
+	@23
+	== DTXUNSH @24	
+	END	
+	IF ~~ THEN	
+EXIT	
+	
+	
+BEGIN DTPING2
+
+CHAIN IF~Global("dtping2","GLOBAL",0)~THEN DTPING2 LL0
+	@25
+	== DTNUOLT @26
+	== DTPING2 @27
+	== DTNUOLT @28
+	END	
+	IF ~~ THEN REPLY @29 EXTERN DTPING2 LL1		
+	IF ~~ THEN REPLY @30 EXTERN DTPING2 LL2		
+
+CHAIN DTPING2 LL1
+	@31
+	END	
+	IF ~~ THEN REPLY @32 GOTO LL3
+
+CHAIN DTPING2 LL2	
+	@33
+	END	
+	IF ~~ THEN REPLY @32 GOTO LL3
+
+CHAIN DTPING2 LL3
+	@34
+	=@35
+	=@36
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping2","GLOBAL",1)~
+EXIT	
+
+CHAIN IF~Global("dtping2","GLOBAL",1)~THEN DTPING2 LL4
+	@71
+	END	
+	IF ~~ THEN REPLY @72 GOTO LL5 
+	IF ~PartyHasItem("dtcant2")~ THEN REPLY @87 GOTO LL6 
+	IF ~PartyHasItem("dtcanti")~ THEN REPLY @87 GOTO LL7 
+	IF ~OR(2) Global("dtping3","GLOBAL",5) Global("dtping3","GLOBAL",6)~ THEN REPLY @102 GOTO LL8 
+	IF ~GlobalGT("dtping3","GLOBAL",4) Global("dtbaobiao","drta01",0)~ THEN REPLY @106 GOTO LL9
+	IF ~OR(2) Global("dtbaobiao","drta01",1) Global("dtbaobiao","drta01",2)~ THEN REPLY @126 GOTO LL10
+	IF ~PartyHasItem("dtzhuan") AreaCheckObject("drta01",Player1)~ THEN REPLY @147 GOTO LL11
+	IF ~Global("dtbaobiao","drta01",5)~ THEN REPLY @194 GOTO LL12
+	IF ~Global("dtbaobiao","drta01",6)~ THEN REPLY @199 GOTO LL13
+
+CHAIN DTPING2 LL12
+	@195
+	=@196
+	=@197
+	=@198
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtbaobiao","drta01",6)
+		GiveGoldForce(800)
+		AddExperienceParty(2000)
+		EraseJournalEntry(@10045)
+		EraseJournalEntry(@10046)
+		AddJournalEntry(@10047,QUEST_DONE)~
+EXIT
+
+CHAIN DTPING2 LL13
+	@200
+	=@201
+	=@202
+	END	
+	IF ~~ THEN 
+EXIT
+
+CHAIN DTPING2 LL5
+	@73
+	END	
+	IF ~~ THEN 
+EXIT
+
+CHAIN DTPING2 LL6
+	@88
+	== DTPING2 @89
+	== DTPING3 @90
+	== DTPING3 @91
+	== DTPING2 @92
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping3","GLOBAL",5)
+		AddExperienceParty(4000)
+		TakePartyItemNum("dtcant2",1)
+		DestroyItem("dtcant2") 
+		EraseJournalEntry(@10009)
+		EraseJournalEntry(@10010)
+		EraseJournalEntry(@10011)
+		AddJournalEntry(@10012,QUEST_DONE)~
+EXIT
+	
+CHAIN DTPING2 LL7
+	@88
+	== DTPING2 @89
+	== DTPING3 @90
+	== DTPING3 @91
+	== DTPING3 @97
+	== DTNUOLT @98
+	== DTPING3 @105
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping3","GLOBAL",6)
+		AddExperienceParty(4000)
+		TakePartyItemNum("dtcanti",1)
+		DestroyItem("dtcanti")
+		EraseJournalEntry(@10009)
+		EraseJournalEntry(@10010)
+		EraseJournalEntry(@10011)
+		AddJournalEntry(@10013,QUEST_DONE)~
+EXIT
+		
+CHAIN DTPING2 LL8		
+	@103
+	=@104
+	END	
+	IF ~~ THEN 
+EXIT
+	
+CHAIN DTPING2 LL9
+	@107
+	=@108
+	END	
+	IF ~~ THEN REPLY @109 GOTO BB1 
+	IF ~~ THEN REPLY @110 GOTO BB2 
+
+CHAIN DTPING2 BB2
+	@111
+	=@112
+	END	
+	IF ~~ THEN REPLY @113 GOTO BB3	
+
+CHAIN DTPING2 BB1	
+	@114
+	=@112
+	END	
+	IF ~~ THEN REPLY @113 GOTO BB3	
+
+CHAIN DTPING2 BB3
+	@115
+	=@116
+	=@117	
+	END	
+	IF ~~ THEN REPLY @118 GOTO BB4	
+
+CHAIN DTPING2 BB4	
+	@119	
+	=@120
+	END	
+	IF ~~ THEN REPLY @121 GOTO BB5	
+	IF ~~ THEN REPLY @122 GOTO BB6	
+
+CHAIN DTPING2 BB6	
+	@123
+	=@124
+	END	
+	IF ~~ THEN 	
+EXIT	
+	
+CHAIN DTPING2 BB5	
+	@125
+	END	
+	IF ~~ THEN 	
+	DO ~SetGlobal("dtbaobiao","drta01",1)
+		AddJournalEntry(@10045,QUEST)~
+EXIT
+
+CHAIN DTPING2 LL10	
+	@127
+	=@128
+	END	
+	IF ~~ THEN
+EXIT	
+	
+CHAIN DTPING2 LL11	
+	@148
+	=@149
+	END	
+	IF ~~ THEN REPLY @150 GOTO SR1		
+	IF ~~ THEN REPLY @151 GOTO SR1		
+
+CHAIN DTPING2 SR1
+	@152
+	=@153
+	END	
+	IF ~~ THEN REPLY @154 GOTO SR2
+
+CHAIN DTPING2 SR2
+	@155
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtbaobiao","drta01",3)
+		TakePartyItemNum("dtzhuan",1)
+		DestroyItem("dtzhuan")
+		CreateCreature("dtqingd",[590.630],9)~
+EXIT
+
+BEGIN DTPING3
+
+CHAIN IF~Global("dtping3","GLOBAL",0)~THEN DTPING3 SS0
+	@37
+	END	
+	IF ~~ THEN REPLY @38 GOTO SS1.1
+	IF ~~ THEN REPLY @39 GOTO SS1
+
+CHAIN DTPING3 SS1		
+	@40
+	END	
+	IF ~~ THEN
+EXIT	
+	
+CHAIN DTPING3 SS1.1	
+	@41
+	END	
+	IF ~~ THEN REPLY @42 GOTO SS2
+	
+CHAIN DTPING3 SS2
+	@43
+	=@44
+	=@45
+	END	
+	IF ~~ THEN REPLY @46 GOTO SS3	
+
+CHAIN DTPING3 SS3	
+	@47
+	=@48
+	END	
+	IF ~~ THEN REPLY @49 GOTO SS4	
+	IF ~~ THEN REPLY @50 GOTO SS5	
+
+CHAIN DTPING3 SS4		
+	@51
+	=@52
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping3","GLOBAL",1)~
+EXIT	
+	
+CHAIN DTPING3 SS5
+	@53
+	=@54
+	END	
+	IF ~~ THEN REPLY @55 GOTO SS6	 	
+	IF ~~ THEN REPLY @56 GOTO SS7	 	
+
+CHAIN DTPING3 SS7
+	@57
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping3","GLOBAL",1)~
+EXIT	
+	
+CHAIN DTPING3 SS6
+	@58
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping3","GLOBAL",2)
+		AddJournalEntry(@10009,QUEST)~
+EXIT	
+	
+CHAIN IF~Global("dtping3","GLOBAL",1)~THEN DTPING3 SS8
+	@59
+	END	
+	IF ~~ THEN REPLY @60 GOTO SS8.1
+	IF ~~ THEN REPLY @61 GOTO SS9	 	
+
+CHAIN DTPING3 SS8.1
+	@65
+	END	
+	IF ~~ THEN 
+EXIT
+
+CHAIN DTPING3 SS9
+	@47
+	=@48
+	END	
+	IF ~~ THEN REPLY @49 GOTO SS4	
+	IF ~~ THEN REPLY @50 GOTO SS5	
+	
+CHAIN IF~Global("dtping3","GLOBAL",2)~THEN DTPING3 SS10
+	@62
+	END	
+	IF ~~ THEN REPLY @63 GOTO SS11		
+	IF ~~ THEN REPLY @67 GOTO SS13	
+	IF ~PartyHasItem("dtxinza")~ THEN REPLY @74 GOTO SS14	
+
+CHAIN DTPING3 SS11
+	@64
+	END	
+	IF ~~ THEN REPLY @66 GOTO SS12
+
+CHAIN DTPING3 SS13	
+	@68
+	END	
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTPING3 SS12	
+	@69
+	=@70
+	END	
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN DTPING3 SS14
+	@75
+	END	
+	IF ~~ THEN REPLY @76 GOTO SS15 	
+
+CHAIN DTPING3 SS15	
+	@77
+	=@78
+	END	
+	IF ~~ THEN REPLY @79 GOTO SS16 	 	
+	IF ~~ THEN REPLY @80 GOTO SS17 	 	
+
+CHAIN DTPING3 SS16
+	@81
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping3","GLOBAL",3)
+		AddJournalEntry(@10010,QUEST)
+		TakePartyItemNum("dtxinza",1)
+		DestroyItem("dtxinza") 
+		GiveItemCreate("dtcant2",Player1,1,0,0)
+		ReputationInc(-1)~
+EXIT
+
+CHAIN DTPING3 SS17
+	@82
+	=@81
+	END	
+	IF ~~ THEN 
+	DO ~SetGlobal("dtping3","GLOBAL",4)
+		AddJournalEntry(@10011,QUEST)
+		TakePartyItemNum("dtxinza",1)
+		DestroyItem("dtxinza") 
+		GiveItemCreate("dtcanti",Player1,1,0,0)~
+EXIT
+
+CHAIN IF~OR(2) Global("dtping3","GLOBAL",3) Global("dtping3","GLOBAL",4)~THEN DTPING3 SS18
+	@83
+	END	
+	IF ~~ THEN REPLY @84 GOTO SS19 	 
+
+CHAIN DTPING3 SS19
+	@85
+	=@86
+	END	
+	IF ~~ THEN 
+EXIT
+
+CHAIN IF~Global("dtping3","GLOBAL",5)~THEN DTPING3 SS20	
+	@93
+	END	
+	IF ~~ THEN REPLY @94 GOTO SS21	  
+	IF ~Global("dtbaobiao","drta01",1)~ THEN REPLY @129 GOTO SS24	  
+	IF ~GlobalGT("dtbaobiao","drta01",4)~ THEN REPLY @175 GOTO AD1  
+
+CHAIN DTPING3 SS24	
+	@130
+	END	
+	IF ~CheckStatGT(Player1,17,DEX)~ THEN REPLY @131 GOTO SS25	   	
+	IF ~CheckStatLT(Player1,18,DEX)~ THEN REPLY @131 GOTO SS26 
+
+CHAIN DTPING3 SS25
+	@132
+	END	
+	IF ~~ THEN
+	DO ~SetGlobal("dtbaobiao","drta01",2)
+		GiveItemCreate("dtzhuan",Player1,1,0,0)
+		AddJournalEntry(@10046,QUEST)~
+EXIT
+
+CHAIN DTPING3 SS26
+	@133
+	END	
+	IF ~~ THEN
+EXIT
+
+CHAIN DTPING3 SS21	
+	@95
+	=@96
+	END	
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN DTPING3 AD1
+	@176
+	=@181
+	=@182
+	END	
+	IF ~~ THEN REPLY @183 GOTO AD3	 	
+
+CHAIN DTPING3 AD3	
+	@184
+	=@185
+	=@186
+	END	
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN IF~Global("dtping3","GLOBAL",6)~THEN DTPING3 SS22
+	@99
+	END	
+	IF ~~ THEN REPLY @94 GOTO SS23	  
+	IF ~Global("dtbaobiao","drta01",1)~ THEN REPLY @129 GOTO SS27	 
+	IF ~GlobalGT("dtbaobiao","drta01",4)~ THEN REPLY @175 GOTO AD5  
+	
+CHAIN DTPING3 SS23	
+	@100
+	=@101
+	END	
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN DTPING3 SS27
+	@134
+	END	
+	IF ~~ THEN REPLY @135 GOTO SS28	 	
+	IF ~~ THEN REPLY @136 GOTO SS29 	
+
+CHAIN DTPING3 SS29	
+	@137
+	END	
+	IF ~~ THEN 
+EXIT
+
+CHAIN DTPING3 SS28
+	@138
+	=@139
+	END	
+	IF ~~ THEN REPLY @140 GOTO SS29.1		
+	IF ~~ THEN REPLY @141 GOTO SS30		
+
+CHAIN DTPING3 SS29.1
+	@142
+	=@143
+	END	
+	IF ~~ THEN 	
+	DO ~SetGlobal("dtbaobiao","drta01",2)
+		GiveItemCreate("dtzhuan",Player1,1,0,0)
+		AddJournalEntry(@10046,QUEST)~
+EXIT
+	
+CHAIN DTPING3 SS30
+	@144
+	=@145
+	=@146
+	END	
+	IF ~~ THEN 	
+	DO ~SetGlobal("dtbaobiao","drta01",2)
+		GiveItemCreate("dtzhuan",Player1,1,0,0)
+		AddJournalEntry(@10046,QUEST)~
+EXIT
+	
+	
+BEGIN DTQINGD
+
+CHAIN IF~Global("dtbaobiao","drta01",4)~THEN DTQINGD XL1
+	@156
+	== DTPING2 @157
+	== DTQINGD @158
+	== DTPING2 @159
+	== DTQINGD @160	
+	END	
+	IF ~~ THEN REPLY @161 EXTERN DTPING2 XL2		 	
+	IF ~~ THEN REPLY @162 EXTERN DTPING2 XL2		 	
+
+CHAIN DTPING2 XL2
+	@163
+	== DTQINGD @164
+	== DTPING2 @165
+	== DTQINGD @166
+	== DTPING2 @167
+	END	
+	IF ~~ THEN REPLY @168 EXTERN DTQINGD XL3	
+	IF ~~ THEN REPLY @169 EXTERN DTQINGD XL3	
+
+CHAIN DTQINGD XL3
+	@170
+	== DTQINGD @171
+	== DTPING3 @172
+	== DTNUOLT @173
+	== DTQINGD @174	
+	END	
+	IF ~~ THEN 
+	DO ~StartCutSceneMode()
+		StartCutScene("DTCUTA3")~
+EXIT
+	
+CHAIN DTPING3 AD5	
+	@187
+	=@188
+	=@189
+	END	
+	IF ~~ THEN REPLY @190 GOTO AD6	  	
+
+CHAIN DTPING3 AD6	
+	@191
+	=@192
+	=@193
+	END	
+	IF ~~ THEN 
+EXIT	
+	

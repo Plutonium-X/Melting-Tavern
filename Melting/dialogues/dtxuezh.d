@@ -1,0 +1,380 @@
+BEGIN DTXUEZH
+
+CHAIN IF~Global("dtxuezh","GLOBAL",0)~THEN DTXUEZH XZ0
+	@0
+	END
+	IF ~~ THEN REPLY @1 GOTO XZ1
+	IF ~~ THEN REPLY @2 GOTO XZ2	
+	IF ~~ THEN REPLY @3 GOTO XZ3	
+	IF ~~ THEN REPLY @4 GOTO XZ4	
+	IF ~Global("dtbansr","GLOBAL",1)~ THEN REPLY @37 GOTO XZ5	
+	IF ~Global("dtbansr","GLOBAL",2)~ THEN REPLY @50 GOTO XZ6	
+	IF ~PartyHasItem("dtptiye")~ THEN REPLY @57 GOTO XZ7	
+	IF ~PartyHasItem("dtmutou")~ THEN REPLY @63 GOTO XZ8	
+	IF ~Global("dtmuxue","GLOBAL",1)~ THEN REPLY @76 GOTO XZ9
+
+
+CHAIN DTXUEZH XZ1
+	@5
+	=@6
+	END
+	IF ~~ THEN REPLY @7 GOTO XZ1.1	
+	IF ~~ THEN REPLY @8 GOTO XZ1.2	
+
+CHAIN DTXUEZH XZ1.1
+	@9
+	=@10
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTXUEZH XZ1.2	
+	@11
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTXUEZH XZ2	
+	@12
+	=@13
+	END
+	IF ~~ THEN REPLY @14 GOTO XZ2.1	 
+
+CHAIN DTXUEZH XZ2.1
+	@15
+	=@16
+	END
+	IF ~~ THEN 
+EXIT	
+	
+CHAIN DTXUEZH XZ3
+	@17
+	=@18
+	END
+	IF ~~ THEN REPLY @19 GOTO XZ3.1	 	
+	IF ~~ THEN REPLY @20 GOTO XZ3.1	 	
+
+CHAIN DTXUEZH XZ3.1
+	@21
+	=@22
+	=@23
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTXUEZH XZ4
+	@24
+	END
+	IF ~~ THEN REPLY @25 GOTO XZ4.1	 	 	
+	IF ~~ THEN REPLY @26 GOTO XZ4.2	 	 	
+	IF ~~ THEN REPLY @27 GOTO XZ4.3	 	 	
+	IF ~~ THEN REPLY @28 GOTO XZ4.4	 	 	
+
+CHAIN DTXUEZH XZ4.4		
+	@29
+	=@30
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTXUEZH XZ4.3			
+	@31
+	=@32
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTXUEZH XZ4.2		
+	@33
+	=@34
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTXUEZH XZ4.1		
+	@35
+	=@36
+	END
+	IF ~~ THEN 
+EXIT		
+
+CHAIN DTXUEZH XZ5
+	@38
+	END
+	IF ~~ THEN REPLY @39 GOTO XZ5.1		
+	IF ~~ THEN REPLY @40 GOTO XZ5.2		
+
+CHAIN DTXUEZH XZ5.1
+	@41	
+	END
+	IF ~~ THEN REPLY @42 GOTO XZ5.3	
+
+CHAIN DTXUEZH XZ5.2
+	@43
+	END
+	IF ~~ THEN REPLY @42 GOTO XZ5.3	
+
+CHAIN DTXUEZH XZ5.3
+	@44
+	END
+	IF ~~ THEN REPLY @45 GOTO XZ5.4	
+
+CHAIN DTXUEZH XZ5.4		
+	@46
+	=@47
+	END
+	IF ~~ THEN REPLY @48 GOTO XZ5.5	
+
+CHAIN DTXUEZH XZ5.5		
+	@49
+	END
+	IF ~~ THEN 
+	DO~SetGlobal("dtbansr","GLOBAL",2)
+	AddJournalEntry(@10002,QUEST)~
+EXIT
+
+CHAIN DTXUEZH XZ6	
+	@51
+	END
+	IF ~~ THEN REPLY @52 GOTO XZ6.1	 	
+	IF ~~ THEN REPLY @53 GOTO XZ6.1	 	
+
+CHAIN DTXUEZH XZ6.1		
+	@54
+	=@55
+	=@56
+	END
+	IF ~~ THEN 
+EXIT	
+
+CHAIN DTXUEZH XZ7
+	@58
+	=@59
+	END
+	IF ~~ THEN REPLY @60 GOTO XZ7.1	 	
+
+CHAIN DTXUEZH XZ7.1
+	@61
+	=@62
+	END
+	IF ~~ THEN 
+	DO ~TakePartyItemNum("dtptiye",1)
+    		DestroyItem("dtptiye") 
+		GiveItemCreate("dtptiy1",Player1,1,0,0)
+		AddJournalEntry(@10003,QUEST)~
+EXIT	
+	
+CHAIN DTXUEZH XZ8
+	@64
+	=@65
+	END
+	IF ~~ THEN REPLY @66 GOTO XZ8.1	 		
+	IF ~~ THEN REPLY @67 GOTO XZ8.1	 		
+	
+CHAIN DTXUEZH XZ8.1
+	@68
+	=@69
+	END
+	IF ~~ THEN REPLY @70 GOTO XZ8.2	  	
+
+CHAIN DTXUEZH XZ8.2	
+	@71
+	=@72
+	END
+	IF ~~ THEN REPLY @73 GOTO XZ8.3	  	
+	IF ~~ THEN REPLY @74 GOTO XZ8.3	  	
+
+CHAIN DTXUEZH XZ8.3		
+	@75
+	END
+	IF ~~ THEN 	
+	DO ~TakePartyItemNum("dtmutou",1)
+		DestroyItem("dtmutou")
+		GiveItemCreate("dtshudi",Player1,1,0,0)
+		AddJournalEntry(@10007,QUEST)~
+EXIT		
+	
+CHAIN DTXUEZH XZ9
+	@77
+	END
+	IF ~~ THEN REPLY @78 GOTO XZ9.1	 
+	IF ~~ THEN REPLY @79 GOTO XZ9.1	 
+
+CHAIN DTXUEZH XZ9.1
+	@80
+	=@81
+	END
+	IF ~~ THEN REPLY @82 GOTO XZ9.2 	
+
+CHAIN DTXUEZH XZ9.2	
+	@83
+	END
+	IF ~~ THEN REPLY @84 GOTO XZ9.3 	 	
+	
+CHAIN DTXUEZH XZ9.3	
+	@85
+	=@86
+	=@87
+	END
+	IF ~~ THEN REPLY @88 GOTO XZ9.4 	 	
+
+CHAIN DTXUEZH XZ9.4	
+	@89
+	=@90
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("dtmuxue","GLOBAL",2)
+		SetGlobal("dtxuezh","GLOBAL",1)~
+EXIT
+	
+	
+CHAIN IF~Global("dtxuezh","GLOBAL",1)~THEN DTXUEZH XZ10
+	@91
+	END
+	IF ~~ THEN REPLY @1 GOTO XZ1
+	IF ~~ THEN REPLY @2 GOTO XZ2	
+	IF ~~ THEN REPLY @3 GOTO XZ3	
+	IF ~~ THEN REPLY @4 GOTO XZ4	
+	IF ~Global("dtbansr","GLOBAL",1)~ THEN REPLY @37 GOTO XZ5	
+	IF ~Global("dtbansr","GLOBAL",2)~ THEN REPLY @50 GOTO XZ6	
+	IF ~PartyHasItem("dtptiye")~ THEN REPLY @57 GOTO XZ7	
+	IF ~PartyHasItem("dtmutou")~ THEN REPLY @63 GOTO XZ8	
+	IF ~Global("dtmuxue","GLOBAL",2)~ THEN REPLY @92 GOTO XZ11
+	IF ~GlobalGT("dtmuxue","GLOBAL",2)~ THEN REPLY @111 GOTO XZ12
+	IF ~Global("dtmuxue","GLOBAL",6)~ THEN REPLY @117 GOTO XZ13
+
+
+CHAIN DTXUEZH XZ11	
+	@93
+	=@94
+	END
+	IF ~~ THEN REPLY @95 GOTO XZ11.1 	
+	IF ~~ THEN REPLY @96 GOTO XZ11.1 	
+
+CHAIN DTXUEZH XZ11.1
+	@97
+	=@98
+	=@99
+	END
+	IF ~~ THEN REPLY @100 GOTO XZ11.2 		
+	IF ~~ THEN REPLY @101 GOTO XZ11.2 		
+
+CHAIN DTXUEZH XZ11.2	
+	@102
+	=@103
+	END
+	IF ~~ THEN REPLY @104 GOTO XZ11.3
+
+CHAIN DTXUEZH XZ11.3
+	@105
+	=@106
+	=@107
+	END
+	IF ~~ THEN REPLY @108 GOTO XZ11.4 	 	
+
+CHAIN DTXUEZH XZ11.4	
+	@109
+	=@110
+	END
+	IF ~~ THEN 	
+	DO ~SetGlobal("dtmuxue","GLOBAL",3)
+		GiveItemCreate("dtxueye",Player1,1,0,0)
+		AddJournalEntry(@10019,QUEST)~
+EXIT
+	
+CHAIN DTXUEZH XZ12		
+	@112
+	=@113
+	END
+	IF ~~ THEN REPLY @114 GOTO XZ12.1	 	 	
+
+CHAIN DTXUEZH XZ12.1
+	@115
+	=@116
+	END
+	IF ~~ THEN 
+EXIT	
+	
+	
+CHAIN DTXUEZH XZ13
+	@118
+	END
+	IF ~~ THEN REPLY @119 GOTO XZ14	 	 	
+	IF ~~ THEN REPLY @120 GOTO XZ14	 	 	
+		
+CHAIN DTXUEZH XZ14
+	@121	
+	=@122 
+	=@123
+	END
+	IF ~~ THEN REPLY @124 GOTO XZ15	  	
+	IF ~~ THEN REPLY @127 GOTO XZ15	  	
+
+CHAIN DTXUEZH XZ15
+	@125	
+	=@126
+	END
+	IF ~~ THEN REPLY @128 GOTO XZ16	  	
+	
+CHAIN DTXUEZH XZ16
+	@129	
+	=@130
+	=@131
+	END
+	IF ~~ THEN REPLY @132 GOTO XZ17	  	
+		
+CHAIN DTXUEZH XZ17	
+	@133	
+	=@134
+	=@135
+	END
+	IF ~~ THEN REPLY @136 GOTO XZ18	  	
+
+CHAIN DTXUEZH XZ18	
+	@137
+	=@138
+	=@139
+	END
+	IF ~~ THEN REPLY @140 GOTO XZ19	  	
+
+CHAIN DTXUEZH XZ19	
+	@141
+	=@142
+	=@143
+	END
+	IF ~~ THEN 
+	DO ~SetGlobal("dtmuxue","GLOBAL",7)
+		SetGlobal("dtxuezh","GLOBAL",2)
+		AddExperienceParty(15000)
+		GiveGoldForce(1000)
+		GiveItemCreate("dtchmao",Player1,1,0,0)
+		EraseJournalEntry(@10021)
+		EraseJournalEntry(@10022)
+		EraseJournalEntry(@10023)
+		EraseJournalEntry(@10024)
+		EraseJournalEntry(@10025)
+		AddJournalEntry(@10028,QUEST_DONE)~
+EXIT
+	
+	
+CHAIN IF~Global("dtxuezh","GLOBAL",2)~THEN DTXUEZH XZ20
+	@144
+	END
+	IF ~~ THEN REPLY @1 GOTO XZ1
+	IF ~~ THEN REPLY @2 GOTO XZ2	
+	IF ~~ THEN REPLY @3 GOTO XZ3	
+	IF ~~ THEN REPLY @4 GOTO XZ4	
+	IF ~Global("dtbansr","GLOBAL",1)~ THEN REPLY @37 GOTO XZ5	
+	IF ~Global("dtbansr","GLOBAL",2)~ THEN REPLY @50 GOTO XZ6	
+	IF ~PartyHasItem("dtptiye")~ THEN REPLY @57 GOTO XZ7	
+	IF ~PartyHasItem("dtmutou")~ THEN REPLY @63 GOTO XZ8	
+	IF ~~ THEN REPLY @145 GOTO XZ21	
+
+CHAIN DTXUEZH XZ21	
+	@146
+	=@147
+	=@148
+	END
+	IF ~~ THEN 
+EXIT	
+	

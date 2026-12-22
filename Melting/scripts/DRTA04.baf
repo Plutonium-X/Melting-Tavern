@@ -1,0 +1,16 @@
+IF
+Exists(Player1)
+Global("dtarea04","drta04",0)
+THEN
+RESPONSE #100
+SetGlobal("dtarea04","drta04",1)
+DisplayStringHead(Player1,@112) 
+CreateCreature("obsfir06",[1435.740],1)
+CreateCreature("obsfir06",[1145.767],15)
+CreateCreature("obsfir06",[1707.856],1)
+CreateCreature("obsfir06",[916.1266],0)
+CreateCreature("obsfir06",[1692.1354],0)
+CreateCreature("dtlaonu",[1374.1244],8)
+//Explore()
+Continue()
+END

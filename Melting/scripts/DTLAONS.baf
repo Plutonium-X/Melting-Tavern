@@ -1,0 +1,30 @@
+IF
+Detect([PC])
+Global("DTLAONU","DRTA04",0)
+THEN
+RESPONSE #100
+SetGlobal("DTLAONU","DRTA04",1)
+Continue()
+END
+
+
+IF
+Detect([PC])
+Global("DTLAONU","DRTA04",1)
+Delay(7)
+THEN
+RESPONSE #100
+DisplayStringHead(Myself,@113)
+SetGlobal("DTLAONU","DRTA04",2)
+Continue()
+END
+
+
+IF
+Detect([PC])
+Global("DTLAONU","DRTA04",2)
+THEN
+RESPONSE #100
+SetGlobal("DTLAONU","DRTA04",0)
+Continue()
+END

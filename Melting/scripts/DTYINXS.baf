@@ -1,0 +1,31 @@
+IF
+Global("dtjuxiang","GLOBAL",1)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtjuxiang","GLOBAL",2)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dtjuxiang","GLOBAL",3)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtjuxiang","GLOBAL",4)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dtjuxiang","GLOBAL",5)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtjuxiang","GLOBAL",6)
+StartDialogueNoSet(Player1)
+Continue()
+END

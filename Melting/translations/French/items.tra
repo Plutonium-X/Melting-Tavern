@@ -1,0 +1,465 @@
+@0 = ~Suc de myconide~
+@1 = ~Vous avez prélevé ce liquide sur un puissant myconide. Ce liquide trouble dégage une odeur singulière. Vous avez peine à imaginer que quelqu'un puisse vouloir s'en servir pour préparer un remède.~
+@2 = ~Gourdin acide à pointes +3~
+@3 = ~Ce gourdin dégage une odeur âcre. Quelques pointes barbelées ont été sommairement fixées à son extrémité. Cependant, son allure rudimentaire ne laisse guère deviner sa réelle puissance. Le gourdin est imprégné du liquide acide qui suinte de la peau des myconides, ce qui lui permet d'infliger à ses adversaires des dégâts d'acide considérables. Pour avoir été longtemps manié par un puissant myconide, il a également acquis des propriétés magiques protectrices.
+
+Capacités spéciales :
+15 % de chances à chaque coup d’infliger 10 points de dégâts d’acide supplémentaires
+15 % de chances à chaque coup de lancer Flèche acide de Melf sur la cible
+Classe d’armure : +1
+Jets de sauvegarde contre les souffles +1
+
+PARAMÈTRES :
+Dégâts : 1D6+3
+TAC0 : +3
+Type de dégâts : contondants
+Poids : 3
+Facteur de vitesse : 1
+Type de compétence : gourdin
+Type : à une main
+Force requise : 5
+
+Non utilisable par :
+Mage~
+@4 = ~Remède limpide~
+@5 = ~Ce flacon de remède a été préparé par Givenchy à partir de suc de myconide et de diverses substances qui vous sont inconnues. Le liquide est devenu incolore, sans saveur et dégage même un léger parfum agréable. Vous n'avez aucune idée de la manière dont Givenchy a pu réaliser ce prodige.~
+@6 = ~Bois de catalpa~
+@7 = ~Ce bois originaire du Kara-Tur est également appelé bois de haricot rouge, en raison de la ressemblance de ses graines avec des haricots rouges. Le catalpa se distingue par son port majestueux et gracieux, ses branches et son feuillage d'un vert tendre, mais il est extrêmement rare. Son bois dégage un parfum discret et singulier qui incite les trolls à le collectionner. Une association pour le moins incongrue.~
+@8 = ~Flûte de catalpa~
+@9 = ~Cette flûte est taillée dans du précieux bois de catalpa. Ses veines sont nettes et son timbre pur et profond. La musique que l'on en tire semble céleste et réconforte l'âme. De plus, aucune odeur de troll ne subsiste sur l'instrument : il a retrouvé le subtil parfum naturel de son bois.~
+@10 = ~Cithare~
+@11 = ~La cithare est un instrument à cordes en bois généralement utilisé par les bardes expérimentés. Celle-ci fut l'instrument favori d'Elf et l'accompagna dans de nombreuses contrées de Faerûn. Le jeu de la cithare laisse une grande place à l'improvisation, et les musiciens chantent généralement leurs propres vers au rythme de la mélodie. Au terme de nombreuses années, cette cithare en est venue à procurer à qui en joue divers bienfaits inattendus.
+
+Capacités spéciales :
+Charisme : +1
+Connaissance : +10
+Dissipe les effets d’immobilisation 3 fois par jour
+Bonus de +1 à la classe d’armure
+
+PARAMÈTRES :
+Poids : 4
+
+Utilisable par :
+Barde
+Paladin~
+@12 = ~Vésicule biliaire du prince yuan-ti~
+@13 = ~Cette vésicule biliaire qui ressemble à celle d'un serpent appartenait en réalité à un puissant prince yuan-ti. Cet ancien chef avait quitté son peuple et semblait chercher quelque chose dans une grotte des collines d'Umar. La vésicule biliaire des yuan-ti ressemble beaucoup à un kaki. On raconte que de mystérieux peuples d'Orient en font un objet de vénération religieuse.~
+@14 = ~Collier du prince yuan-ti~
+@15 = ~Ce collier était porté par le prince yuan-ti qui avait quitté les siens. Les yuan-ti n'ont guère de cou distinct et leur peau est extrêmement lisse, mais le prince avait tout de même trouvé le moyen de le porter. Les yuan-ti versés dans les arts magiques ont enchanté ce collier pour accroître les capacités de lancement de sorts de son porteur. Selon la rumeur, le prince avait quitté son peuple dans l'espoir de trouver un remède à la malédiction qui frappait les siens.
+
+Capacités spéciales :
+Permet de mémoriser un sort profane supplémentaire de chaque niveau (2 et 3)
+Bonus de +1 à la vitesse d’incantation
+
+PARAMÈTRES :
+Poids : 1
+
+Utilisable par :
+Mage
+Barde~
+@16 = ~Romanée-Conti~
+@17 = ~Le Romanée-Conti est un vin rouge mondialement réputé, de la plus haute qualité, recherché par presque tous les nobles et les riches. Pour bien des gens, posséder une bouteille de ce vin dans leur cave représente l'accomplissement d'une vie. Roi des vins rouges, le Romanée-Conti est non seulement un symbole de statut social, mais aussi un vin de rêve, incarnation de ce qu'il y a de plus raffiné en la matière. Deltu avait réservé ce verre de vin pour sa propre consommation et n'y a pas ajouté de bile de yuan-ti.~
+@18 = ~Poêlée de légumes~
+@19 = ~Cette poêlée de légumes est le fruit d'un grand savoir-faire culinaire. Elle se compose principalement de laitue, accompagnée d'une sauce d'huître que l'on ne trouve qu'à Riatavin. Cette sauce, obtenue à partir d'huîtres fraîches, révèle pleinement son arôme lorsqu'on l'associe à la laitue. Ce plat est particulièrement bénéfique pour la santé et renforce les défenses de l'organisme.
+
+Capacité spéciale :
+Bonus permanent de +1 aux jets de sauvegarde contre la pétrification et la métamorphose~
+@20 = ~Marteau de cruauté +3~
+@21 = ~Avant de devenir usurier, Lémarus était un pirate de renom qui avait un temps dominé tous les groupes de pirates du nord de la Côte des Épées. Mais à la suite d'une expédition maritime qui tourna mal, ses hommes contestèrent son autorité. Lémarus échappa à la mort en sautant à l'eau, puis abandonna la piraterie pour se livrer à l'usure. Bien qu'il ait désormais choisi de se battre avec deux épées longues, il conserve toujours ce redoutable marteau de guerre qu'il maniait déjà au temps où il était pirate.
+
+Capacités spéciales :
+Inflige 3 points de dégâts de feu supplémentaires à chaque coup
+20 % de chances à chaque coup de lancer Manteau
+Constitution : +1
+
+PARAMÈTRES :
+Dégâts : 2D4+3
+TAC0 : +3
+Type de dégâts : contondants
+Poids : 4
+Facteur de vitesse : 1
+Type de compétence : marteau de guerre
+Type : à une main
+Force requise : 18
+
+Non utilisable par :
+Druide
+Mage
+Voleur
+Moine
+Belluaire~
+@22 = ~Caisse de matériaux de construction~
+@23 = ~Cette caisse de matériaux de construction, que vous avez obtenue non sans peine auprès de la forge de Franc-Marché, est plus lourde que vous ne l'imaginiez. Noratu attend de pouvoir s'en servir pour aménager son auberge.~
+@24 = ~Cape de la persévérance~
+@25 = ~Cette cape, confectionnée avec soin par le nain Noratu, faisait autrefois partie de son équipement personnel. Ce nain possède un esprit d'entreprise et une volonté hors du commun, et entend se bâtir une entreprise qui lui soit propre en Amn. La cape offre toutes sortes de bienfaits à ceux qui s'efforcent de parvenir à leurs fins, leur permettant de se concentrer sur leurs objectifs sans subir diverses distractions.
+
+Capacités spéciales :
+Bonus de +2 à la classe d’armure contre les projectiles
+Infravision
+Crée 1 potion de concentration mentale par jour
+
+PARAMÈTRES :
+Poids : 3
+
+Non utilisable par :
+Tueur de magicien~
+@26 = ~Sang écarlate~
+@27 = ~Vous avez reçu ce flacon de Givenchy. Le sang rouge sombre qu'il contient est parcouru de reflets dorés. Vous ignorez à qui appartient ce sang, mais il semble que le boire vous permettra de communiquer avec les statues du complexe souterrain.~
+@28 = ~Main tranchée de l'esclave nain~
+@29 = ~Cette main tranchée s'est décomposée, preuve que le nain est mort depuis fort longtemps. Desséchée, rêche, elle est véritablement répugnante. Seul l'anneau qui brille encore à l'un de ses doigts indique que le propriétaire de cette main était un surveillant des esclaves nains.~
+@30 = ~Anneau de servitude~
+@31 = ~Cet anneau était porté par l'esclave nain dont vous avez trouvé la main tranchée. À l'intérieur de l'anneau est gravé le mot « Surveillant », symbole de la servitude à laquelle son propriétaire était voué. Après avoir permis à l'âme de l'esclave nain de trouver le repos, vous avez obtenu cet anneau qui conserve encore ses propriétés magiques.
+
+Capacités spéciales :
+Points de vie maximum : +5
+Régénération de 1 point de vie par round
+Crée 1 huile de rapidité par jour~
+@32 = ~Dépouille du grand prêtre~
+@33 = ~Ces ossements constituent la dépouille du grand prêtre Landir. Au terme d'innombrables années, les substances contenues dans ses os ont commencé à en altérer la couleur. Landir organisa et conçut les rites sacrificiels de la tribu Annar, mais fut assassiné par son propre enfant. Ses ossements peuvent ouvrir la porte du tombeau.~
+@34 = ~Injonction du désespoir +3~
+@35 = ~Cette fronde appartenait à Landir, de la tribu Annar. De son vivant, ses ambitions étaient immenses. Il considérait que le sang de son peuple méritait la vénération de toutes les races du monde. Pour le prouver, il n'hésita pas à réduire les autres races en esclavage et à leur ordonner de s'entre-tuer. Finalement, la tribu Annar se joignit elle-même à ces massacres sans espoir et Landir périt de la main de son propre enfant. Landir se servait fréquemment de cette fronde pour corriger les esclaves récalcitrants. Ses redoutables projectiles plongeaient toutes ses victimes dans le désespoir.
+
+Capacités spéciales :
+Nombre d’attaques par round : +1
+Applique le bonus de Force
+Force : +1
+Crée 5 billes +3 par jour
+
+PARAMÈTRES :
+Dégâts : +3
+TAC0 : +3
+Type de dégâts : projectile (perforants)
+Poids : 0
+Facteur de vitesse : 3
+Type de compétence : fronde
+Type : à une main
+Force requise : 3
+
+Non utilisable par :
+Kensaï
+Cavalier~
+@36 = ~Clef de la dernière chambre de la nécropole~
+@37 = ~Vous avez découvert cette clef dans les appartements de la reine, dans la chambre intérieure de la nécropole. Son propriétaire était de son vivant un haut garde de la reine Annar. Elle semble permettre d'ouvrir la dernière porte du tombeau.~
+@38 = ~Journal complet de la reine~
+@39 = ~Ce journal complet, écrit par la reine Annar, a été reconstitué à partir de cinq fragments. Il relate les derniers jours de cette « fière » tribu :
+
+« La tribu Annar est un peuple sacré et béni des dieux. Mais depuis que les miens ont quitté Éternelle-Rencontre, ils sont depuis bien longtemps en butte au mépris et à l'indifférence. Nul ne fait plus cas du glorieux passé et du sang sacré des Annar. Nous sommes contraints de vivre au milieu de ces viles races inférieures et de rebâtir notre foyer dans une forêt sauvage et désordonnée…
+
+Il faut changer cette situation, retrouver notre noblesse. Aujourd'hui encore, mes ministres sont venus me conseiller, me rappelant sans cesse la glorieuse mission de la tribu Annar et son histoire éclatante. Mais je sais fort bien qu'il est impossible de remonter le cours de l'histoire. C'est de nos propres mains que nous devons ouvrir une nouvelle ère…
+
+Cette forêt nous nourrira et ses habitants se plieront à notre volonté. Le grand prêtre Landir m'a dit avoir conçu un projet grandiose, mais il lui fallait mon consentement. Après avoir longuement hésité, j'ai fini par accéder à sa requête. Il semble qu'il eût déjà commencé à mettre ce projet en œuvre auparavant…
+
+Je vois arriver de plus en plus de gens appartenant à d'autres races dans la forêt où nous vivons. Eh bien, je suppose qu'il nous faudra de grands sacrifices pour retrouver notre gloire passée. Les races les plus faibles sont vouées à disparaître : voilà ce que Landir appelle le sacrifice. Les travaux du complexe souterrain ont commencé…
+
+Ces sacrifices ont sombré dans la folie. Chacun lève son coutelas contre son prochain. J'ai dû laisser les derniers survivants pénétrer dans la chambre intérieure, mais même ces ministres ont perdu la raison. Cropsy avait raison : la quête du sang pur n'est pas un honneur, c'est une malédiction. Mais mes enfants sont déjà nées. Les pauvres petites ne pourront que périr dans ce massacre… »
+
+Ce journal complet renferme les souvenirs de la reine. Il permet d'ouvrir la porte de ses appartements, dans la chambre intérieure de la nécropole.~
+@40 = ~Malédiction venimeuse de la rancœur +4~
+@41 = ~Ce cimeterre était autrefois l'arme de Cropsy, haut serviteur de la tribu Annar. Sa lame d'acier fin, imprégnée d'un puissant poison, peut infliger des blessures mortelles à ses adversaires. En outre, par un usage prolongé, le porteur du cimeterre devient lui-même immunisé contre toutes sortes de poisons. Cropsy fut le compagnon de la reine Annar et le dernier des elfes du soleil à survivre à ce sacrifice sanglant. Ce haut serviteur avait conscience de la tragédie criminelle que constituaient ces massacres fratricides, mais ne pouvait empêcher la situation de s'aggraver. Afin de protéger la reine et ses enfants, Cropsy fut contraint de tenir jusqu'au bout et de tuer tous ceux de son peuple qui le défiaient. Ce puissant cimeterre sème l'effroi et affaiblit ses adversaires à chaque coup porté. C'est grâce à lui que Cropsy devint le dernier survivant.
+
+Capacités spéciales :
+15 % de chances à chaque coup de lancer Doigt de mort
+25 % de chances à chaque coup de lancer Poison
+Nombre d’attaques par round : +1
+Immunité au poison
+
+PARAMÈTRES :
+Dégâts : 1D8+4, +4 points de dégâts de poison
+TAC0 : +4
+Type de dégâts : tranchants
+Poids : 3
+Facteur de vitesse : 1
+Type de compétence : cimeterre, wakizashi, ninja-to
+Type : à une main
+Force requise : 8
+
+Non utilisable par :
+Clerc
+Mage
+Voleur~
+@42 = ~Phylactère de la demi-liche~
+@43 = ~Ce phylactère appartenant à la demi-liche Cropsy était autrefois une émeraude finement sculptée, aujourd'hui ternie. La reine Annar avait offert cette gemme à Cropsy en gage de leur amour. Lorsque Cropsy commença à se transformer en liche et perdit progressivement la raison, il en fit son phylactère.~
+@44 = ~Croc imputrescible~
+@45 = ~Cette dent aux reflets dorés est dure et difficile à briser. Il s'agit d'une substance solide qui se forme au cours de la transformation d'un humanoïde en mort-vivant. Elle est généralement imprégnée de magie nécromantique et peut servir de matériau pour renforcer un équipement.~
+@46 = ~Ossements du chien de chasse~
+@47 = ~Il s'agit des ossements d'un chien de chasse, manifestement emporté dans la chambre intérieure de la nécropole par un noble Annar. Que son maître ait voulu le tuer ou qu'il ait désiré quitter ce monde en compagnie de son animal, cette pauvre petite créature a connu un destin tragique.~
+@48 = ~Fève volcanique~
+@49 = ~Ce qu'on appelle la « fève volcanique » est en réalité une noix coûteuse et rare. Elle ne pousse que dans les régions au climat tempéré dont les quatre saisons sont bien distinctes. Sa coque est dure, mais son fruit est particulièrement charnu. Sa saveur douce et sa texture croquante lui ont valu le surnom de reine des noix. On raconte que certains chiens aiment les collectionner et qu'elles constituent aussi le mets favori des furets.~
+@50 = ~Désir de rédemption +3~
+@51 = ~Cette lance était autrefois le symbole du passage à l'âge adulte de la tribu Annar. On raconte que chaque elfe du soleil doit, le jour où il atteint sa majorité, pénétrer dans la forêt et abattre seul une proie plus puissante que lui afin de prouver sa valeur. Convaincus de posséder un sang plus pur que celui des autres elfes du soleil, les Annar accordaient davantage d'importance à cette cérémonie. Ils fournissaient à ceux qui y participaient des armes plus puissantes que les autres tribus et leur imposaient des exigences plus sévères. Givenchy, née dans la nécropole souterraine, ne put jamais accomplir ce rite. Ce n'est qu'au terme de longues années d'étude après sa survie qu'elle redécouvrit les traditions de son peuple.
+
+Capacités spéciales :
+20 % de chances à chaque coup de lancer Mot de pouvoir : étourdissement
+Octroie la maîtrise supérieure de la lance
+Plus rapide qu’une lance ordinaire
+Dextérité : +1
+
+PARAMÈTRES :
+Dégâts : 1D6+3, +3 points de dégâts d’électricité
+TAC0 : +3
+Type de dégâts : perforants
+Poids : 3
+Facteur de vitesse : 1
+Type de compétence : lance
+Type : à deux mains
+Force requise : 5
+
+Non utilisable par :
+Clerc
+Mage
+Voleur
+Moine
+Belluaire~
+@52 = ~Heaume de l'héritage~
+@53 = ~Ce heaume vient du lointain Val de Bise, dans le Nord. Sa conception s'inspire des farouches tribus barbares de la région. On raconte que leurs membres portent ces ornements pour symboliser la transmission de leur sang et que seuls les plus fiers guerriers peuvent porter le heaume de l'héritage. Un voyageur des Dix-Cités le donna à Cropsy lors d'un voyage vers le sud, en lui souhaitant un avenir radieux. Cropsy avait autrefois espéré remettre ce heaume à ses enfants. Il rêvait d'un monde idéal où eux et lui, coiffés de heaumes et revêtus d'armures, chasseraient ensemble dans les forêts et les montagnes.
+
+Capacités spéciales :
+Bonus de +1 au TAC0
+Bonus de +1 à la classe d’armure
+Résistance au feu magique : +5 %
+Résistance au froid magique : +5 %
+
+PARAMÈTRES :
+Poids : 1
+
+Non utilisable par :
+Mage
+Voleur
+Barde
+Moine
+Kensaï~
+@54 = ~Malédiction venimeuse de la rancœur +5~
+@55 = ~Ce cimeterre était autrefois l'arme de Cropsy, haut serviteur de la tribu Annar. Sa lame d'acier fin, imprégnée d'un puissant poison, peut infliger des blessures mortelles à ses adversaires. En outre, par un usage prolongé, le porteur du cimeterre devient lui-même immunisé contre toutes sortes de poisons. Cropsy fut le compagnon de la reine Annar et le dernier des elfes du soleil à survivre à ce sacrifice sanglant. Ce haut serviteur avait conscience de la tragédie criminelle que constituaient ces massacres fratricides, mais ne pouvait empêcher la situation de s'aggraver. Afin de protéger la reine et ses enfants, Cropsy fut contraint de tenir jusqu'au bout et de tuer tous ceux de son peuple qui le défiaient. Ce puissant cimeterre sème l'effroi et affaiblit ses adversaires à chaque coup porté. C'est grâce à lui que Cropsy devint le dernier survivant.
+
+Les crocs de morts-vivants incorporés à cette arme lui confèrent une puissance accrue.
+
+Capacités spéciales :
+20 % de chances à chaque coup de lancer Doigt de mort
+30 % de chances à chaque coup de lancer Poison
+Nombre d’attaques par round : +1
+Immunité au poison
+
+PARAMÈTRES :
+Dégâts : 1D8+5, +5 points de dégâts de poison
+TAC0 : +5
+Type de dégâts : tranchants
+Poids : 3
+Facteur de vitesse : 0
+Type de compétence : cimeterre, wakizashi, ninja-to
+Type : à une main
+Force requise : 8
+
+Non utilisable par :
+Clerc
+Mage
+Voleur~
+@56 = ~Désir de rédemption +4~
+@57 = ~Cette lance était autrefois le symbole du passage à l'âge adulte de la tribu Annar. On raconte que chaque elfe du soleil doit, le jour où il atteint sa majorité, pénétrer dans la forêt et abattre seul une proie plus puissante que lui afin de prouver sa valeur. Convaincus de posséder un sang plus pur que celui des autres elfes du soleil, les Annar accordaient davantage d'importance à cette cérémonie. Ils fournissaient à ceux qui y participaient des armes plus puissantes que les autres tribus et leur imposaient des exigences plus sévères. Givenchy, née dans la nécropole souterraine, ne put jamais accomplir ce rite. Ce n'est qu'au terme de longues années d'étude après sa survie qu'elle redécouvrit les traditions de son peuple.
+
+Les crocs de morts-vivants incorporés à cette arme lui confèrent une puissance accrue.
+
+Capacités spéciales :
+30 % de chances à chaque coup de lancer Mot de pouvoir : étourdissement
+Octroie la grande maîtrise de la lance
+Plus rapide qu’une lance ordinaire
+Dextérité : +1
+
+PARAMÈTRES :
+Dégâts : 1D6+4, +4 points de dégâts d’électricité
+TAC0 : +3
+Type de dégâts : perforants
+Poids : 3
+Facteur de vitesse : 0
+Type de compétence : lance
+Type : à deux mains
+Force requise : 5
+
+Non utilisable par :
+Clerc
+Mage
+Voleur
+Moine
+Belluaire~
+@58 = ~Marteau de cruauté +4~
+@59 = ~Avant de devenir usurier, Lémarus était un pirate de renom qui avait un temps dominé tous les groupes de pirates du nord de la Côte des Épées. Mais à la suite d'une expédition maritime qui tourna mal, ses hommes contestèrent son autorité. Lémarus échappa à la mort en sautant à l'eau, puis abandonna la piraterie pour se livrer à l'usure. Bien qu'il ait désormais choisi de se battre avec deux épées longues, il conserve toujours ce redoutable marteau de guerre qu'il maniait déjà au temps où il était pirate.
+
+Les crocs de morts-vivants incorporés à cette arme lui confèrent une puissance accrue.
+
+Capacités spéciales :
+Inflige 4 points de dégâts de feu supplémentaires à chaque coup
+30 % de chances à chaque coup de lancer Manteau
+Constitution : +2
+
+PARAMÈTRES :
+Dégâts : 2D4+4
+TAC0 : +4
+Type de dégâts : contondants
+Poids : 4
+Facteur de vitesse : 1
+Type de compétence : marteau de guerre
+Type : à une main
+Force requise : 18
+
+Non utilisable par :
+Druide
+Mage
+Voleur
+Moine
+Belluaire~
+@60 = ~Romanée-Conti empoisonné~
+@61 = ~Le Romanée-Conti est un vin rouge mondialement réputé, de la plus haute qualité, recherché par presque tous les nobles et les riches. Pour bien des gens, posséder une bouteille de ce vin dans leur cave représente l'accomplissement d'une vie. Roi des vins rouges, le Romanée-Conti est non seulement un symbole de statut social, mais aussi un vin de rêve, incarnation de ce qu'il y a de plus raffiné en la matière. Deltu a versé de la bile de yuan-ti dans ce verre de vin. Nul ne sait quels ravages ce poison violent pourrait causer.~
+@62 = ~Fragment du journal de la reine, I~
+@63 = ~Ce fragment du journal, écrit par la reine Annar, relate les derniers jours de cette « fière » tribu :
+
+« La tribu Annar est un peuple sacré et béni des dieux. Mais depuis que les miens ont quitté Éternelle-Rencontre, ils sont depuis bien longtemps en butte au mépris et à l'indifférence. Nul ne fait plus cas du glorieux passé et du sang sacré des Annar. Nous sommes contraints de vivre au milieu de ces viles races inférieures et de rebâtir notre foyer dans une forêt sauvage et désordonnée… »
+
+Ce fragment renferme les derniers souvenirs de la reine. Il permet d'ouvrir une porte de la chambre intérieure de la nécropole.~
+@64 = ~Fragment du journal de la reine, II~
+@65 = ~Fragment du journal de la reine, III~
+@66 = ~Fragment du journal de la reine, IV~
+@67 = ~Fragment du journal de la reine, V~
+@68 = ~Poussière du repentir~
+@69 = ~Les reliques laissées par le peuple Annar se sont changées, une fois brûlées, en une poussière indestructible. Un sentiment de repentir éternel s'est cristallisé en ces cendres dorées que le feu ne peut consumer. En s'en couvrant le corps, on absorbe l'énergie magique qu'elles recèlent, tandis qu'un sentiment de profonde tristesse envahit le cœur et y demeure longtemps.
+
+Capacité spéciale :
+Points de vie : +3 de façon permanente~
+@70 = ~Ce fragment du journal, écrit par la reine Annar, relate les derniers jours de cette « fière » tribu :
+
+« Il faut changer cette situation, retrouver notre noblesse. Aujourd'hui encore, mes ministres sont venus me conseiller, me rappelant sans cesse la glorieuse mission de la tribu Annar et son histoire éclatante. Mais je sais fort bien qu'il est impossible de remonter le cours de l'histoire. C'est de nos propres mains que nous devons ouvrir une nouvelle ère… »
+
+Ce fragment renferme les derniers souvenirs de la reine. Il permet d'ouvrir une porte de la chambre intérieure de la nécropole.~
+
+@71 = ~Ce fragment du journal, écrit par la reine Annar, relate les derniers jours de cette « fière » tribu :
+
+« Cette forêt nous nourrira et ses habitants se plieront à notre volonté. Le grand prêtre Landir m'a dit avoir conçu un projet grandiose, mais il lui fallait mon consentement. Après avoir longuement hésité, j'ai fini par accéder à sa requête. Il semble qu'il eût déjà commencé à mettre ce projet en œuvre auparavant… »
+
+Ce fragment renferme les derniers souvenirs de la reine. Il permet d'ouvrir une porte de la chambre intérieure de la nécropole.~
+
+@72 = ~Ce fragment du journal, écrit par la reine Annar, relate les derniers jours de cette « fière » tribu :
+
+« Je vois arriver de plus en plus de gens appartenant à d'autres races dans la forêt où nous vivons. Eh bien, je suppose qu'il nous faudra de grands sacrifices pour retrouver notre gloire passée. Les races les plus faibles sont vouées à disparaître : voilà ce que Landir appelle le sacrifice. Les travaux du complexe souterrain ont commencé… »
+
+Ce fragment renferme les derniers souvenirs de la reine. Il permet d'ouvrir une porte de la chambre intérieure de la nécropole.~
+
+@73 = ~Ce fragment du journal, écrit par la reine Annar, relate les derniers jours de cette « fière » tribu :
+
+« Ces sacrifices ont sombré dans la folie. Chacun lève son coutelas contre son prochain. J'ai dû laisser les derniers survivants pénétrer dans la chambre intérieure, mais même ces ministres ont perdu la raison. Cropsy avait raison : la quête d'un sang glorieux n'est pas un honneur, c'est une malédiction. Mais mes enfants sont déjà nées. Les pauvres petites ne pourront que périr dans ce massacre… »
+
+Ce fragment renferme les derniers souvenirs de la reine. Il permet d'ouvrir une porte de la chambre intérieure de la nécropole.~
+
+@74 = ~Fragment de bouclier ancestral~
+@75 = ~Ce fragment fait partie d'un bouclier brisé, qui s'est scindé en deux moitiés très régulières. Vous avez trouvé l'une de ces moitiés. À en juger par ce morceau, on peut seulement dire que le bouclier était gris. Si vous pouviez retrouver la seconde moitié, peut-être serait-il possible de le reconstituer.~
+@76 = ~Protection des ancêtres +3~
+@77 = ~Ce puissant bouclier appartenait à un clan nain du nom de Feïn, qui vivait jadis dans les plaines de l'Amn. Aujourd'hui, toute trace de leur histoire a disparu. Rares sont ceux qui connaissent les souffrances qu'ils ont endurées, mais des rumeurs prétendent que les nains Feïn furent en réalité réduits en esclavage par une tribu d'elfes du soleil. Comme son nom l'indique, la Protection des ancêtres fut forgée par ce malheureux peuple afin de protéger sa descendance. Les elfes du soleil capturèrent ces nains, mais ils craignaient tant les puissants pouvoirs de ce bouclier qu'ils finirent par le briser en deux. Lorsque <CHARNAME> le restaura intégralement, la gloire des nains Feïn put de nouveau resplendir dans le monde.
+
+Capacités spéciales :
+Lance Poison sur l’attaquant chaque fois que le porteur est touché
+Semences de feu, 2 fois par jour (incantation instantanée)
+Immunité aux dégâts des armes normales
+
+PARAMÈTRES :
+Classe d’armure : bonus de +4
+Poids : 10
+Force requise : 10
+
+Non utilisable par :
+Druide
+Mage
+Voleur
+Barde
+Moine
+Kensaï~
+@78 = ~Colle de Desha~
+@79 = ~Nul ne connaît la composition de cette colle, mais c'est certainement l'un des meilleurs matériaux de ce genre que l'on puisse trouver en Amn. Seuls les artisans maîtres dans l'art de la forge en conservent généralement des réserves qui, en raison de son prix élevé, ne sont jamais très importantes.~
+@80 = ~Bouclier ancestral réparé~
+@81 = ~Noratu a réuni les fragments de ce bouclier ancestral à l'aide de sa colle. Si le bouclier est physiquement intact, ses puissantes capacités n'ont pas pour autant été restaurées. Depuis que Noratu l'a touché, une force indescriptible semble circuler dans l'objet, d'où s'élèvent parfois d'étranges murmures.~
+@82 = ~Pierre d'Ioun d'essence animale~
+@83 = ~Même les dieux doivent reconnaître que les animaux de Faerûn possèdent souvent une sensibilité spirituelle supérieure à celle des humanoïdes. Ainsi, le furet nommé Flocon découvrit par hasard cette belle pierre sur un voyageur et la garda cachée auprès de lui. Au terme de nombreuses années, la pierre s'imprégna elle aussi de l'essence spirituelle des animaux.
+
+Capacités spéciales :
+Transforme la créature ciblée en écureuil 3 fois par jour
+Bonus de +1 à la classe d’armure
+
+PARAMÈTRES :
+Poids : 2~
+
+@84 = ~Relique funéraire de Takmor~
+@85 = ~Cette ceinture appartenait à Takmor, qui se changea en zombie après sa mort. Plus qu'un objet funéraire, c'est une vieille lanière qu'on a oublié de jeter lorsqu'on a préparé son corps pour l'ensevelissement. Mais toutes les choses peuvent trouver une utilité. Après s'être imprégnée de l'énergie des morts-vivants libérée lors de la transformation du corps, cette ceinture a également acquis quelques propriétés magiques.
+
+Capacités spéciales :
+Résistance aux dégâts contondants : +15 %
+Bonus de +1 aux jets de sauvegarde contre les baguettes
+Dégénérescence, 2 fois par jour (incantation instantanée)
+
+PARAMÈTRES :
+Poids : 2
+
+Non utilisable par :
+Tueur de magicien~
+
+@86 = ~Tenue de serveuse~
+@87 = ~Ce vêtement est du genre de ceux que portent habituellement les serveuses des tavernes et des auberges. Si personne n'en a jamais réglementé la coupe, les serveuses portent généralement des tenues semblables pour qu'on puisse aisément les reconnaître au milieu du tumulte de ces établissements.~
+@88 = ~Sac de poisson frais~
+@89 = ~Ce sac de poisson frais contient la marchandise que vous a confiée Given le poissonnier. Malgré le soin apporté à le fermer, l'odeur du poisson s'en échappe constamment.~
+@90 = ~Pot de chair de ver charognard~
+@91 = ~Ce pot contient de la chair juteuse de ver charognard. Contrairement aux variétés souterraines, les vers charognards qui vivent près des ruisseaux sont plus gros et leur chair est plus juteuse. En remplissant ce pot, vous y avez également mis quelques œufs de ces créatures.~
+@92 = ~Filet magique du nuage mortel~
+@93 = ~Longtemps, ce filet de pêche ne fut qu'un filet ordinaire. Mais il captura un jour, par hasard, un puissant poisson ancestral. Ce ne fut manifestement qu'un concours de circonstances, mais le filet acquit ainsi une partie des pouvoirs du poisson magique. Il est donc devenu un équipement destiné aux aventuriers plutôt qu'aux pêcheurs.
+
+Capacités spéciales :
+Nuage mortel, 2 fois par jour (incantation instantanée)
+
+PARAMÈTRES :
+Poids : 1~
+@94 = ~Bague de fiançailles de Deltu~
+@95 = ~Deltu et sa fiancée ont acheté ensemble cette bague qui symbolise leur amour bien fragile. Deltu est si frivole qu'empêcher ce mariage reviendrait à sauver cette femme. L'anneau possède néanmoins un dessin fort original, avec un diamant brillant serti sur une monture d'or en forme de cœur.~
+@96 = ~Cotte de mailles du courage de Franc-Marché +3~
+@97 = ~Cette armure a été forgée à quatre mains par un forgeron de Franc-Marché et son épouse, qui en firent don à <CHARNAME> en remerciement de son aide à leur famille. Il faut en réalité beaucoup de courage pour commercer dans un lieu comme Franc-Marché : il convient non seulement de posséder un certain talent pour le négoce, mais également de savoir résister aux humiliations des nobles et aux extorsions des voleurs. Le forgeron et son épouse manquaient manifestement de ce courage. Ils se sont donc efforcés de façonner cette armure dans l'espoir d'en transmettre à la personne qui les a aidés. Cette cotte de mailles du courage accroît la force de son porteur et lui offre diverses protections.
+
+Capacités spéciales :
+Bonus de +1 à la classe d’armure
+Bonus de +1 aux jets de sauvegarde
+Force : +1
+Résistance aux dégâts magiques : +5 %
+
+PARAMÈTRES :
+Classe d’armure de base : 1
+Poids : 15
+Force requise : 8
+
+Non utilisable par :
+Druide
+Mage
+Voleur
+Barde
+Moine
+Kensaï
+Archer
+Traqueur
+Belluaire~
+@98 = ~Cotte de mailles du courage de Franc-Marché +4~
+@99 = ~Cette armure a été forgée à quatre mains par un forgeron de Franc-Marché et son épouse, qui en firent don à <CHARNAME> en remerciement de son aide à leur famille. Il faut en réalité beaucoup de courage pour commercer dans un lieu comme Franc-Marché : il convient non seulement de posséder un certain talent pour le négoce, mais également de savoir résister aux humiliations des nobles et aux extorsions des voleurs. Le forgeron et son épouse manquaient manifestement de ce courage. Ils se sont donc efforcés de façonner cette armure dans l'espoir d'en transmettre à la personne qui les a aidés. Cette cotte de mailles du courage accroît la force de son porteur et lui offre diverses protections.
+
+Les crocs de morts-vivants incorporés à cette armure lui confèrent une puissance accrue.
+
+Capacités spéciales :
+Bonus de +2 à la classe d’armure
+Bonus de +2 aux jets de sauvegarde
+Force : +1
+Résistance aux dégâts magiques : +5 %
+
+PARAMÈTRES :
+Classe d’armure de base : 0
+Poids : 15
+Force requise : 8
+
+Non utilisable par :
+Druide
+Mage
+Voleur
+Barde
+Moine
+Kensaï
+Archer
+Traqueur
+Belluaire~

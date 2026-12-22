@@ -1,0 +1,10 @@
+IF
+Global("dtyufan","GLOBAL",6)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtyufan","GLOBAL",7)
+StartDialogueNoSet(Player1)
+Continue()
+END
+

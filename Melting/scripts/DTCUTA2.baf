@@ -1,0 +1,23 @@
+IF
+True()
+THEN
+RESPONSE #100
+CutSceneId(Player1)
+Wait(2)
+DisplayStringHead("dtfuqin",@120)
+Wait(2)
+PlaySound("CAS_M06")
+//CreateVisualEffect("SPFLADOW",[430.500])
+CreateVisualEffect("SPFLADOW",[452.435])
+CreateVisualEffect("SPFLADOW",[489.536])
+CreateVisualEffect("SPFLADOW",[396.516])
+Wait(2)
+CreateVisualEffectObject("SPPOLYMP","dtfuqin")
+SmallWait(30)
+ActionOverride("dtfuqin",DestroySelf())
+SmallWait(10)
+CreateCreature("dtbanwy",[460.530],1)
+Wait(3)
+MultiPlayerSync()
+EndCutSceneMode()
+END      

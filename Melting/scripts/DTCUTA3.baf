@@ -1,0 +1,23 @@
+IF
+True()
+THEN
+RESPONSE #100
+CutSceneId(Player1)
+Wait(1)
+ActionOverride("dtqingd",FaceObject("dtping3"))
+Wait(1)
+DisplayStringHead("dtqingd",@129)
+Wait(2)
+ActionOverride("dtqingd",ForceSpell("dtping3",MAGIC_MISSILE_SURE_HIT))
+Wait(1)
+DisplayStringHead("dtping3",@130)
+Wait(2)
+DisplayStringHead("dtqingd",@131)
+Wait(4)
+ActionOverride("dtqingd",MoveToPoint([562.698]))
+ActionOverride("dtqingd",DestroySelf())
+Wait(3)
+SetGlobal("dtbaobiao","drta01",5)
+MultiPlayerSync()
+EndCutSceneMode()
+END      

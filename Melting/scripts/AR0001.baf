@@ -1,0 +1,19 @@
+IF
+Exists(Player1)
+Global("dtxunrw","GLOBAL",2)
+Global("dtareashe","AR2001",0)
+THEN
+RESPONSE #100
+SetGlobal("dtareashe","AR2001",1)
+CreateCreature("dtpangn",[360.480],14)
+Continue()
+END
+
+IF
+Global("dtpangn","GLOBAL",3)
+NumDead("DTDASHO",1)
+THEN
+RESPONSE #100
+SetGlobal("dtpangn","GLOBAL",6)
+Continue()
+END

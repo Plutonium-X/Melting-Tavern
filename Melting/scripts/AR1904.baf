@@ -1,0 +1,9 @@
+IF
+Global("dtshige","GLOBAL",3)
+Global("dtmutouinbag","GLOBAL",0)
+THEN
+RESPONSE #100
+ActionOverride("Container 2",CreateItem("dtmutou",1,0,0))
+SetGlobal("dtmutouinbag","GLOBAL",1)
+Continue()
+END

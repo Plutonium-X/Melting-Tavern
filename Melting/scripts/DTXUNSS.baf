@@ -1,0 +1,42 @@
+IF
+Global("dtxunsh","GLOBAL",0)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtxunsh","GLOBAL",1)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dtxunsh","GLOBAL",3)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtxunsh","GLOBAL",4)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dtxunsh","GLOBAL",6)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtxunsh","GLOBAL",7)
+StartDialogueNoSet(Player1)
+Continue()
+END
+
+
+IF
+Global("dtxunsh","GLOBAL",8)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtxunsh","GLOBAL",9)
+StartDialogueNoSet(Player1)
+Continue()
+END

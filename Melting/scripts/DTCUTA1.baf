@@ -1,0 +1,22 @@
+IF
+True()
+THEN
+RESPONSE #100
+CutSceneId(Player1)
+Wait(2)
+FadeToColor([30.0],0)
+Wait(3)
+MoveViewPoint([668.578],INSTANT)
+TriggerActivation("Todt04",TRUE)
+OpenDoor("DRTA03DOOR1")
+SetGlobal("dtmuxue","GLOBAL",5)
+FadeFromColor([30.0],0)
+Wait(2)
+EraseJournalEntry(@10017)
+EraseJournalEntry(@10018)
+EraseJournalEntry(@10019)
+AddJournalEntry(@10020,QUEST_DONE)
+AddJournalEntry(@10021,QUEST)
+MultiPlayerSync()
+EndCutSceneMode()
+END      

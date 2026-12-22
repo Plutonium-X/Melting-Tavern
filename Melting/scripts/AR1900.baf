@@ -1,0 +1,14 @@
+IF
+Exists(Player1)
+Global("dtareajumo","AR1900",0)
+Global("dtbansr","GLOBAL",2)
+THEN
+RESPONSE #100
+SetGlobal("dtareajumo","AR1900",1)
+CreateCreature("dttangu",[500.2660],0)
+CreateCreature("ICMYC01",[545.2705],0)
+CreateCreature("ICMYC01",[455.2705],0)
+CreateCreature("ICMYC01",[455.2615],0)
+CreateCreature("ICMYC01",[545.2615],0)
+Continue()
+END

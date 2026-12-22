@@ -1,0 +1,47 @@
+IF
+Exists(Player1)
+Global("dtarea01","drta01",0)
+THEN
+RESPONSE #100
+CreateCreature("dtnuolt",[735.338],2)
+CreateCreature("dtping1",[815.494],15)
+CreateCreature("dtping2",[602.400],9)
+CreateCreature("dtping3",[725.649],8)
+CreateCreature("dtshige",[414.470],11)
+CreateCreature("dtchong",[432.468],4)
+CreateCreature("dtbansr",[424.564],15)
+CreateCreature("dtxunsh",[687.493],9)
+TriggerActivation("Todt02",FALSE)
+TriggerActivation("dt02if",TRUE)
+SetGlobal("dtarea01","drta01",1)
+Explore()
+Continue()
+END
+
+
+IF
+Global("dtxunrw","GLOBAL",3)
+GlobalTimerExpired("dtjianshe","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("dtxunrw","GLOBAL",4)
+SetGlobal("dtxunsh","GLOBAL",3)
+Continue()
+END
+
+
+IF
+Global("dtxunsh","GLOBAL",5)
+Global("dtxunrw","GLOBAL",4)
+THEN
+RESPONSE #100
+SetGlobal("dtxunrw","GLOBAL",5)
+TriggerActivation("Dtif02",FALSE)
+TriggerActivation("Todt02",TRUE)
+Continue()
+END
+
+
+
+
+

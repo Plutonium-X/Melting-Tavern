@@ -1,0 +1,9 @@
+IF
+Global("dtpangn","GLOBAL",1)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtpangn","GLOBAL",2)
+StartDialogueNoSet(Player1)
+Continue()
+END

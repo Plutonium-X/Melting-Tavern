@@ -1,0 +1,9 @@
+IF
+Global("dtbaobiao","drta01",3)
+See([PC])
+THEN
+RESPONSE #100
+SetGlobal("dtbaobiao","drta01",4)
+StartDialogueNoSet(Player1)
+Continue()
+END

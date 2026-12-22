@@ -1,0 +1,418 @@
+BACKUP  ~Melting/backup~
+AUTHOR  ~Merzbau~
+VERSION ~3.6~
+README  ~Melting/Translations/%s/readme.txt~
+
+ALWAYS
+  ACTION_IF GAME_IS ~eet~ BEGIN
+    OUTER_SET bg2_chapter = 12
+  END ELSE BEGIN
+    OUTER_SET bg2_chapter = 0
+  END
+  OUTER_FOR (i=1; i<=10; i=i+1) BEGIN
+    OUTER_SET bg2_chapter = bg2_chapter + 1
+    OUTER_TEXT_SPRINT name_source ~bg2_chapter_%i%~
+    OUTER_SET EVAL ~%name_source%~ = bg2_chapter
+  END
+
+ACTION_DEFINE_ARRAY dtnoconvert BEGIN Setup END
+ACTION_DEFINE_ARRAY dtreload BEGIN END
+
+  LAF HANDLE_CHARSETS
+    INT_VAR
+      infer_charsets = 1
+	  from_utf8 = 1
+    STR_VAR
+      tra_path = EVAL ~%MOD_FOLDER%/Translations~
+      noconvert_array = dtnoconvert
+      reload_array = dtreload
+  END
+END
+
+AUTO_TRA ~Melting/Translations/%s~
+
+LANGUAGE ~Chinese~
+         ~Schinese~
+         ~Melting/Translations/Schinese/Setup.tra~
+		 
+LANGUAGE ~Francais~
+         ~French~
+         ~Melting/Translations/Schinese/French.tra~
+
+BEGIN @0
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+LOAD_TRA ~Melting/Translations/%LANGUAGE%/Setup.tra~
+ADD_JOURNAL @10000 @10001 @10002 @10003 @10004 @10005 @10006 @10007 @10008 @10009 @10010 @10011 @10012 @10013 @10014 @10015 @10016 @10017 @10018 @10019 @10020 @10021 @10022 @10023 @10024 @10025 @10026 @10027 @10028 @10029 @10030 @10031 @10032 @10033 @10034 @10035 @10036 @10037 @10038 @10039 @10040 @10041 @10042 @10043 @10044 @10045 @10046 @10047
+USING ~Melting/Translations/%LANGUAGE%/Setup.tra~
+END
+
+APPEND ~state.ids~
+~0x80101FEF CD_STATE_NOTVALID~
+UNLESS ~CD_STATE_NOTVALID~
+
+LAF HANDLE_AUDIO END
+
+COPY_EXISTING ar2000.are override
+ LPF fj_are_structure 
+  INT_VAR
+  fj_type = 2    
+  fj_box_left = 1535
+  fj_box_top = 1596
+  fj_box_right = 1670
+  fj_box_bottom = 1692
+  fj_cursor_idx = 30   // door
+  fj_flags        = 512 
+ //   fj_flags        = 4   
+ //   fj_flags        = 512  
+ //   fj_flags        = 516  
+  fj_vertex_0 = 1535 + (1652 << 16)
+  fj_vertex_1 = 1620 + (1692 << 16)
+  fj_vertex_2 = 1670 + (1638 << 16)
+  fj_vertex_3 = 1588 + (1596 << 16)
+ STR_VAR
+  fj_structure_type   = region
+  fj_name             = DRTA01  
+  fj_destination_area = DRTA01 
+  fj_destination_name = Entry  
+ END
+ LPF fj_are_structure INT_VAR
+  fj_loc_x = 1705
+  fj_loc_y = 1560
+  fj_orientation = 10 
+ STR_VAR
+  fj_structure_type = entrance
+  fj_name = DRTA01
+ END
+
+COPY ~Melting/areas/DRTA01.ARE~    ~override/DRTA01.ARE~
+COPY ~Melting/areas/DRTA01.WED~    ~override/DRTA01.WED~
+COPY ~Melting/areas/DRTA01HT.BMP~  ~override/DRTA01HT.BMP~
+COPY ~Melting/areas/DRTA01LM.BMP~  ~override/DRTA01LM.BMP~
+COPY ~Melting/areas/DRTA01SR.BMP~  ~override/DRTA01SR.BMP~
+COPY ~Melting/areas/DRTA02.ARE~    ~override/DRTA02.ARE~
+COPY ~Melting/areas/DRTA02.WED~    ~override/DRTA02.WED~
+COPY ~Melting/areas/DRTA02HT.BMP~  ~override/DRTA02HT.BMP~
+COPY ~Melting/areas/DRTA02LM.BMP~  ~override/DRTA02LM.BMP~
+COPY ~Melting/areas/DRTA02SR.BMP~  ~override/DRTA02SR.BMP~
+COPY ~Melting/areas/DRTA03.ARE~    ~override/DRTA03.ARE~
+COPY ~Melting/areas/DRTA03.WED~    ~override/DRTA03.WED~
+COPY ~Melting/areas/DRTA03HT.BMP~  ~override/DRTA03HT.BMP~
+COPY ~Melting/areas/DRTA03LM.BMP~  ~override/DRTA03LM.BMP~
+COPY ~Melting/areas/DRTA03SR.BMP~  ~override/DRTA03SR.BMP~
+COPY ~Melting/areas/DRTA04.ARE~    ~override/DRTA04.ARE~
+COPY ~Melting/areas/DRTA04.WED~    ~override/DRTA04.WED~
+COPY ~Melting/areas/DRTA04HT.BMP~  ~override/DRTA04HT.BMP~
+COPY ~Melting/areas/DRTA04LM.BMP~  ~override/DRTA04LM.BMP~
+COPY ~Melting/areas/DRTA04SR.BMP~  ~override/DRTA04SR.BMP~
+COPY ~Melting/areas/DRTA05.ARE~    ~override/DRTA05.ARE~
+COPY ~Melting/areas/DRTA05.WED~    ~override/DRTA05.WED~
+COPY ~Melting/areas/DRTA05HT.BMP~  ~override/DRTA05HT.BMP~
+COPY ~Melting/areas/DRTA05LM.BMP~  ~override/DRTA05LM.BMP~
+COPY ~Melting/areas/DRTA05SR.BMP~  ~override/DRTA05SR.BMP~
+COPY ~Melting/areas/DRTA06.ARE~    ~override/DRTA06.ARE~
+COPY ~Melting/areas/DRTA06.WED~    ~override/DRTA06.WED~
+COPY ~Melting/areas/DRTA06HT.BMP~  ~override/DRTA06HT.BMP~
+COPY ~Melting/areas/DRTA06LM.BMP~  ~override/DRTA06LM.BMP~
+COPY ~Melting/areas/DRTA06SR.BMP~  ~override/DRTA06SR.BMP~
+COPY ~Melting/areas/DRTA07.ARE~    ~override/DRTA07.ARE~
+COPY ~Melting/areas/DRTA07.WED~    ~override/DRTA07.WED~
+COPY ~Melting/areas/DRTA07HT.BMP~  ~override/DRTA07HT.BMP~
+COPY ~Melting/areas/DRTA07LM.BMP~  ~override/DRTA07LM.BMP~
+COPY ~Melting/areas/DRTA07SR.BMP~  ~override/DRTA07SR.BMP~
+
+ACTION_IF GAME_IS ~bg2ee eet~ THEN BEGIN
+
+COPY ~Melting/ee/DRTA01~  ~override~
+COPY ~Melting/ee/DRTA02~  ~override~
+COPY ~Melting/ee/DRTA03~  ~override~
+COPY ~Melting/ee/DRTA04~  ~override~
+COPY ~Melting/ee/DRTA05~  ~override~
+COPY ~Melting/ee/DRTA06~  ~override~
+COPY ~Melting/ee/DRTA07~  ~override~
+
+END ELSE BEGIN 
+
+COPY ~Melting/areas/DRTA01.MOS~  ~override/DRTA01.MOS~
+COPY ~Melting/areas/DRTA01.TIS~  ~override/DRTA01.TIS~
+COPY ~Melting/areas/DRTA02.MOS~  ~override/DRTA02.MOS~
+COPY ~Melting/areas/DRTA02.TIS~  ~override/DRTA02.TIS~
+COPY ~Melting/areas/DRTA03.MOS~  ~override/DRTA03.MOS~
+COPY ~Melting/areas/DRTA03.TIS~  ~override/DRTA03.TIS~
+COPY ~Melting/areas/DRTA04.MOS~  ~override/DRTA04.MOS~
+COPY ~Melting/areas/DRTA04.TIS~  ~override/DRTA04.TIS~
+COPY ~Melting/areas/DRTA05.MOS~  ~override/DRTA05.MOS~
+COPY ~Melting/areas/DRTA05.TIS~  ~override/DRTA05.TIS~
+COPY ~Melting/areas/DRTA06.MOS~  ~override/DRTA06.MOS~
+COPY ~Melting/areas/DRTA06.TIS~  ~override/DRTA06.TIS~
+COPY ~Melting/areas/DRTA07.MOS~  ~override/DRTA07.MOS~
+COPY ~Melting/areas/DRTA07.TIS~  ~override/DRTA07.TIS~
+
+END
+
+COPY ~Melting/bams~  ~override~
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+
+COPY ~Melting/ee/dtmqdes.bam~  ~override/dtmqdes.bam~
+COPY ~Melting/ee/dtccdes.bam~  ~override/dtccdes.bam~
+COPY ~Melting/ee/dtiodes.bam~  ~override/dtiodes.bam~
+COPY ~Melting/ee/dtyfdes.bam~  ~override/dtyfdes.bam~
+COPY ~Melting/ee/dtjsdes.bam~  ~override/dtjsdes.bam~
+COPY ~Melting/ee/dtwydes.bam~  ~override/dtwydes.bam~
+
+END
+
+
+COPY_EXISTING ~ar1904.are~ ~override~
+WRITE_ASCII 0x94 ~AR1904~
+BUT_ONLY_IF_IT_CHANGES
+
+
+COMPILE EVALUATE_BUFFER
+
+~Melting/SCRIPTS/DRTA01.baf~
+~Melting/SCRIPTS/DRTA02.baf~
+~Melting/SCRIPTS/DRTA03.baf~
+~Melting/SCRIPTS/DRTA04.baf~
+~Melting/SCRIPTS/DRTA05.baf~
+~Melting/SCRIPTS/DRTA06.baf~
+~Melting/SCRIPTS/DRTA07.baf~
+~Melting/SCRIPTS/DTIF01.baf~
+~Melting/SCRIPTS/DTIF02.baf~
+~Melting/SCRIPTS/DTIF03.baf~
+~Melting/SCRIPTS/DTIF04.baf~
+~Melting/SCRIPTS/DTIF05.baf~
+~Melting/SCRIPTS/DTIF06.baf~
+~Melting/SCRIPTS/DTIF07.baf~
+~Melting/SCRIPTS/DTIF08.baf~
+~Melting/SCRIPTS/DTIF09.baf~
+~Melting/SCRIPTS/DTXUNSS.baf~
+~Melting/SCRIPTS/DTHEZUI.baf~
+~Melting/SCRIPTS/DTBANSS.baf~
+~Melting/SCRIPTS/DTDASHS.baf~
+~Melting/SCRIPTS/DTHAIZS.baf~
+~Melting/SCRIPTS/DTDX01.baf~
+~Melting/SCRIPTS/DTDX02.baf~
+~Melting/SCRIPTS/DTDX03.baf~
+~Melting/SCRIPTS/DTYINXS.baf~
+~Melting/SCRIPTS/DTCUTA1.baf~
+~Melting/SCRIPTS/DTCUTA2.baf~
+~Melting/SCRIPTS/DTCUTA3.baf~
+~Melting/SCRIPTS/DTLAONS.baf~
+~Melting/SCRIPTS/DTWUYAS.baf~
+~Melting/SCRIPTS/DTJINMS.baf~
+~Melting/SCRIPTS/DTFUQIS.baf~
+~Melting/SCRIPTS/DTHUOLU.baf~
+~Melting/SCRIPTS/DTYUFAN.baf~
+~Melting/SCRIPTS/DTQINGD.baf~
+
+
+EXTEND_BOTTOM ~Baldur.bcs~ ~Melting/scripts/Baldur.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR2000.bcs~ ~Melting/scripts/AR2000.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR2007.bcs~ ~Melting/scripts/AR2007.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR1900.bcs~ ~Melting/scripts/AR1900.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR1904.bcs~ ~Melting/scripts/AR1904.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR1100.bcs~ ~Melting/scripts/AR1100.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR1106.bcs~ ~Melting/scripts/AR1106.baf~ EVALUATE_BUFFER
+EXTEND_BOTTOM ~AR0334.bcs~ ~Melting/scripts/AR0334.baf~ EVALUATE_BUFFER
+
+ACTION_FOR_EACH areaname IN  ~AR0001~ BEGIN
+  ACTION_IF FILE_EXISTS_IN_GAME ~%areaname%.bcs~ THEN BEGIN
+    EXTEND_BOTTOM ~%areaname%.bcs~ ~Melting/scripts/%areaname%.baf~ EVALUATE_BUFFER
+  END ELSE BEGIN
+    COMPILE EVALUATE_BUFFER ~Melting/scripts/%areaname%.baf~
+  END
+END
+
+
+COMPILE ~Melting/Dialogues/dtugno1.d~
+COMPILE ~Melting/Dialogues/dtugno2.d~
+COMPILE ~Melting/Dialogues/dtugno3.d~
+COMPILE ~Melting/Dialogues/dtugno4.d~
+
+COMPILE EVALUATE_BUFFER
+
+        ~Melting/Dialogues/dtxunsh.d~
+        ~Melting/Dialogues/dtnuolt.d~
+        ~Melting/Dialogues/dtping1.d~
+        ~Melting/Dialogues/dtbansr.d~
+        ~Melting/Dialogues/dtxuezh.d~
+        ~Melting/Dialogues/dtshige.d~
+        ~Melting/Dialogues/dtliuya.d~
+        ~Melting/Dialogues/dthaizi.d~
+
+
+ACTION_IF GAME_IS ~SOA TOB BGT~ THEN BEGIN
+
+COPY ~Melting/bmp/MPAL256.bmp~   ~override~
+COPY ~Melting/bmp/MPALETTE.bmp~  ~override~
+COPY ~Melting/bmp/RANGES12.bmp~  ~override~
+
+END
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+
+COPY ~Melting/portraits/enhanced/dtnlpor.bmp~ ~override~
+COPY ~Melting/portraits/enhanced/dtxspor.bmp~ ~override~
+COPY ~Melting/portraits/enhanced/dtxzpor.bmp~ ~override~
+COPY ~Melting/portraits/enhanced/dtfqpor.bmp~ ~override~
+COPY ~Melting/portraits/enhanced/dthzpor.bmp~ ~override~
+
+END ELSE BEGIN 
+
+COPY ~Melting/portraits/vanilla/dtnlpor.bmp~ ~override~
+COPY ~Melting/portraits/vanilla/dtxspor.bmp~ ~override~
+COPY ~Melting/portraits/vanilla/dtxzpor.bmp~ ~override~
+COPY ~Melting/portraits/vanilla/dtfqpor.bmp~ ~override~
+COPY ~Melting/portraits/vanilla/dthzpor.bmp~ ~override~
+
+END
+
+COPY ~Melting/creatures/dtnuolt.cre~ ~override~
+  SAY NAME1 @2
+  SAY NAME2 @2
+
+COPY ~Melting/creatures/dtping1.cre~ ~override~
+  SAY NAME1 @3
+  SAY NAME2 @3
+
+COPY ~Melting/creatures/dtshige.cre~ ~override~
+  SAY NAME1 @4
+  SAY NAME2 @4
+
+COPY ~Melting/creatures/dtping2.cre~ ~override~
+  SAY NAME1 @5
+  SAY NAME2 @5
+
+COPY ~Melting/creatures/dtbansr.cre~ ~override~
+  SAY NAME1 @6
+  SAY NAME2 @6
+
+COPY ~Melting/creatures/dtping3.cre~ ~override~
+  SAY NAME1 @7
+  SAY NAME2 @7
+
+COPY ~Melting/creatures/dtxunsh.cre~ ~override~
+  SAY NAME1 @8
+  SAY NAME2 @8
+
+COPY ~Melting/creatures/dtchong.cre~ ~override~
+  SAY NAME1 @9
+  SAY NAME2 @9
+
+COPY ~Melting/creatures/dtxuezh.cre~ ~override~
+  SAY NAME1 @10
+  SAY NAME2 @10
+
+COPY ~Melting/creatures/dttangu.cre~ ~override~
+  SAY NAME1 @11
+  SAY NAME2 @11
+
+COPY ~Melting/creatures/dtshern.cre~ ~override~
+  SAY NAME1 @12
+  SAY NAME2 @12
+
+COPY ~Melting/creatures/dtpangn.cre~ ~override~
+  SAY NAME1 @18
+  SAY NAME2 @18
+
+COPY ~Melting/creatures/dtdasho.cre~ ~override~
+  SAY NAME1 @19
+  SAY NAME2 @19
+
+COPY ~Melting/creatures/dthaizi.cre~ ~override~
+  SAY NAME1 @20
+  SAY NAME2 @20
+
+COPY ~Melting/creatures/dtyinxi.cre~ ~override~
+  SAY NAME1 @21
+  SAY NAME2 @21
+
+COPY ~Melting/creatures/dtlaonu.cre~ ~override~
+  SAY NAME1 @22
+  SAY NAME2 @22
+
+COPY ~Melting/creatures/dtkulou.cre~ ~override~
+
+COPY ~Melting/creatures/dtwuyao.cre~ ~override~
+  SAY NAME1 @23
+  SAY NAME2 @23
+
+COPY ~Melting/creatures/dtjingm.cre~ ~override~
+  SAY NAME1 @24
+  SAY NAME2 @24
+
+COPY ~Melting/creatures/dtjingf.cre~ ~override~
+  SAY NAME1 @25
+  SAY NAME2 @25
+
+COPY ~Melting/creatures/dtbanwy.cre~ ~override~
+  SAY NAME1 @26
+  SAY NAME2 @26
+
+COPY ~Melting/creatures/dtfuqin.cre~ ~override~
+  SAY NAME1 @27
+  SAY NAME2 @27
+
+COPY ~Melting/creatures/dtxigou.cre~ ~override~
+  SAY NAME1 @28
+  SAY NAME2 @28
+
+COPY ~Melting/creatures/dthuoxy.cre~ ~override~
+  SAY NAME1 @29
+  SAY NAME2 @29
+
+COPY ~Melting/creatures/dtjiang.cre~ ~override~
+  SAY NAME1 @30
+  SAY NAME2 @30
+
+COPY ~Melting/creatures/dtyufan.cre~ ~override~
+  SAY NAME1 @31
+  SAY NAME2 @31
+
+COPY ~Melting/creatures/dtchgzi.cre~ ~override~
+  SAY NAME1 @32
+  SAY NAME2 @32
+
+COPY ~Melting/creatures/dtqingd.cre~ ~override~
+  SAY NAME1 @33
+  SAY NAME2 @33
+
+
+COPY_EXISTING ~TRMER04.cre~ ~override/TRMER04.cre~
+WRITE_ASCII 0x250 ~NONE~ 	 #8   // class script
+BUT_ONLY_IF_IT_CHANGES
+
+
+ACTION_IF GAME_IS ~bg2ee eet~ THEN BEGIN
+  COPY ~Melting/ee/DTHTXT.mos~  ~override~
+END ELSE BEGIN
+  COPY ~Melting/textscreen/DTHTXT.mos~     ~override~
+END
+
+COPY ~Melting/textscreen/DTHTXT.2da~ ~override~
+    REPLACE ~1001~ @99
+
+
+COPY ~Melting/items/dtlvdin.sto~ ~override/dtlvdin.sto~
+SAY 0xc @1
+SAY 0xa4 @13
+SAY 0xb8 @14
+SAY 0xcc @15
+SAY 0xe0 @16
+SAY 0xf4 @17
+
+
+COPY ~Melting/effect~  ~override~
+
+
+ACTION_IF GAME_IS ~SOA TOB BGT~ THEN BEGIN
+LOAD_TRA ~Melting/translations/%LANGUAGE%/items.tra~
+INCLUDE ~%MOD_FOLDER%/lib/items.tpa~
+END
+
+ACTION_IF GAME_IS ~BG2EE EET~ THEN BEGIN
+LOAD_TRA ~Melting/translations/%LANGUAGE%/items_ee.tra~
+INCLUDE ~%MOD_FOLDER%/lib/items_ee.tpa~
+END

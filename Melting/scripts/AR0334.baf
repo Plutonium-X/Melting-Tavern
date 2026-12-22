@@ -1,0 +1,75 @@
+IF
+  Global("dtCromwellwd","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("dtCromwellwd","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("dtrenya",3)
+    TakePartyItemNum("dtwanda",1)	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtrenya") 	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtwanda") 	
+    GiveItemCreate("dtwandd",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+
+IF
+  Global("dtCromwellcm","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("dtCromwellcm","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("dtrenya",3)
+    TakePartyItemNum("dtchmao",1)	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtrenya") 	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtchmao") 	
+    GiveItemCreate("dtchmaa",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+IF
+  Global("dtCromwellcz","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("dtCromwellcz","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("dtrenya",3)
+    TakePartyItemNum("dtchuiz",1)	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtrenya") 	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtchuiz") 	
+    GiveItemCreate("dtchuii",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END
+
+
+IF
+  Global("dtCromwellaw","GLOBAL",1)
+  Global("ForgeStuff","GLOBAL",1)
+THEN
+  RESPONSE #100
+    SetGlobal("dtCromwellaw","GLOBAL",0)
+    SetGlobal("ForgeStuff","GLOBAL",0)
+    TakePartyItemNum("dtrenya",3)
+    TakePartyItemNum("dtaltwea",1)	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtrenya") 	
+    DestroyItem("dtrenya") 
+    DestroyItem("dtaltwea") 	
+    GiveItemCreate("dtaltwee",Player1,1,0,0)
+    SetGlobal("ForgeItem","GLOBAL",1) 
+    ActionOverride("wsmith01",StartDialogueNoSet([PC]))
+END

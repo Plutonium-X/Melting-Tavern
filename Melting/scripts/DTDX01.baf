@@ -1,0 +1,37 @@
+IF
+Clicked([0])
+Global("dtdx01","drta03",0)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@107)
+END
+
+IF
+Clicked([0])
+Global("dtdx01","drta03",1)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@109)
+END
+
+
+
+IF
+Clicked([0])
+Global("dtdx01","drta03",2)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@110)
+SetGlobal("dtjuxiang","GLOBAL",5)
+CreateCreature("dtyinxi",[657.267],0)
+END
+
+
+IF
+Clicked([0])
+Global("dtdx01","drta03",3)
+THEN 
+RESPONSE #100
+DisplayStringHead(Myself,@111)
+END
+

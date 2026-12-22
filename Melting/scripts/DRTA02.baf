@@ -1,0 +1,10 @@
+IF
+Exists(Player1)
+Global("dtarea02","drta02",0)
+THEN
+RESPONSE #100
+SetGlobal("dtarea02","drta02",1)
+CreateCreature("dthaizi",[424.413],7)
+Explore()
+Continue()
+END

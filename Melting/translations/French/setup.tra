@@ -1,0 +1,280 @@
+@0 = ~L'Auberge du Creuset~
+@1 = ~L'auberge de Noratu~
+@2 = ~Noratu~
+@3 = ~Voyageur ivre~
+@4 = ~Elf, le poète~
+@5 = ~Lélia, l'amnésique~
+@6 = ~Palamir~
+@7 = ~Deltu, le désœuvré~
+@8 = ~Éleni~
+@9 = ~Flocon~
+@10 = ~Givenchy, l'érudite~
+@11 = ~Tyran myconide~
+@12 = ~Prince yuan-ti isolé~
+@13 = ~Bière spéciale de Noratu~
+@14 = ~Vin de fruits de Franc-Marché~
+@15 = ~Bière blonde trouble~
+@16 = ~Vin rouge de Pétrus~
+@17 = ~Vin oriental de Longquan~
+@18 = ~Femme du forgeron~
+@19 = ~Lémarus~
+@20 = ~Apparition d'une jeune fille~
+@21 = ~Esprit du colosse gardien~
+@22 = ~Fantôme d'un esclave~
+@23 = ~Grand prêtre Landir~
+@24 = ~Elfe de haut rang (homme)~
+@25 = ~Elfe de haut rang (femme)~
+@26 = ~Cropsy, la demi-liche~
+@27 = ~Cropsy~
+@28 = ~Esprit d'un chien de chasse~
+@29 = ~Avatar de la volonté des ancêtres~
+@30 = ~Takmor, le zombie~
+@31 = ~Given, le poissonnier~
+@32 = ~Ver charognard juteux~
+@33 = ~Luberg~
+
+
+@99 = ~Depuis votre départ de Château-Suif, les aventures se succèdent autour de vous. Vous semblez déjà prendre l'habitude de cette vie d'errance. Mais alors que vous décidez enfin de faire halte pour goûter un instant de tranquillité, le destin vous rappelle une fois de plus combien il est imprévisible. Qui aurait pu imaginer qu'un secret insoupçonné dormait sous cette auberge de Franc-Marché ? Le lieu de repos est désormais le point de départ d'un nouveau voyage. Noratu a construit un escalier permettant d'accéder au niveau inférieur. D'énormes engrenages s'entassent en désordre à côté, offrant un spectacle étrangement inquiétant. L'aventure semble vous appeler, et vous décidez de vous remettre en chemin.~ [DTOST4]
+@100 = ~Ces énormes engrenages entassés pêle-mêle dégagent une inexplicable impression d'oppression.~
+@101 = ~Vous vous apprêtez à descendre cet escalier, mais vous constatez qu'il ne mène à rien : le sol n'a pas encore été aménagé.~
+@102 = ~Hic… À boire… Hic…~
+@103 = ~Dépêche-toi d'apporter à boire… Femme !~
+@104 = ~Le sol est à l'envers, ici…~
+@105 = ~Ah… Atchoum…~
+@106 = ~Qu'il… Qu'il fait chaud…~
+@107 = ~Quoi que vous fassiez, cette majestueuse statue ne réagit pas. Il semble que vous deviez trouver un autre moyen de procéder.~
+@108 = ~Une grande variété d'épices est disposée ici, preuve de l'excellent savoir-faire du cuisinier de l'auberge.~
+@109 = ~Les yeux de cette statue scintillent, mais celle-ci ne réagit toujours pas à votre présence. Peut-être devriez-vous d'abord examiner les autres statues.~
+@110 = ~Les yeux de cette statue scintillent. Lorsque vous la touchez, un grondement s'élève du sol.~
+@111 = ~Vous avez triomphé de cette épreuve. Le colosse gardien ne vous prête plus attention.~
+@112 = ~Aussi incroyable que cela puisse paraître, une immense fournaise se dresse au centre du complexe souterrain. Des vagues de chaleur insupportable vous assaillent.~
+@113 = ~La fournaise… doit… continuer à brûler…~
+@114 = ~Ce colossal fourneau continue de brûler. Il semble que ce soit la raison de la chaleur anormale qui règne dans l'auberge de Noratu.~
+@115 = ~Ces mystérieuses niches funéraires sont disposées en rangs serrés et se prolongent vers les profondeurs, comme si elles n'avaient pas de fin.~
+@116 = ~Ces majestueuses statues se dressent devant vous. Elles représentent des guerriers dans le style elfique traditionnel, mais avec des proportions encore plus imposantes.~
+@117 = ~Lorsque vous ramassez ces ossements, un bruit assourdissant retentit soudain autour de vous. Vous sentez le sol trembler sous vos pieds.~
+@118 = ~Cette statue représente une noble elfe dont la silhouette gracieuse souligne toute la majesté. Taillée dans un matériau précieux, elle brille d'un éclat éblouissant.~
+@119 = ~Cette statue est d'une facture exceptionnellement élaborée, témoignage des efforts acharnés de son créateur. Malgré sa petite taille, son expression trahit une détermination remarquable.~
+@120 = ~Il n'y a pas de fin… Seule la mort est l'aboutissement. Brûler… Brûler tout le monde !~
+@121 = ~Des flammes ardentes dansent encore dans cet incinérateur, où d'innombrables corps ont été brûlés. S'en approcher ne serait pas prudent.~
+@122 = ~Depuis la mort de la demi-liche, les flammes de cet incinérateur brûlent avec une violence accrue. Quoi qu'il contienne, y plonger la main n'est certainement pas une bonne idée.~
+@123 = ~Un puissant sentiment du devoir vous pousse à supporter la douleur intense des brûlures et à plonger la main dans l'incinérateur. Après une fouille éprouvante, vous en retirez le phylactère de la demi-liche.~
+@124 = ~Vous avez déjà récupéré le phylactère de la demi-liche. Il serait évidemment insensé de vous approcher une nouvelle fois de cet incinérateur en proie aux flammes.~
+@125 = ~Vous jetez le phylactère de Cropsy dans la fournaise. Un cri atroce et désespéré retentit : la demi-liche disparaît définitivement de ce monde.~ [UNEARM07]
+@126 = ~Lorsque vous réunissez tous les fragments du journal de la reine, les pages éparses s'assemblent d'elles-mêmes, comme par magie, pour reformer le journal complet.~
+@127 = ~Lorsque vous jetez cet objet dans la fournaise, les flammes redoublent d'intensité. Après une bouffée de chaleur, vous constatez qu'il en subsiste une poignée de poussière.~
+@128 = ~Lorsque vous ramassez ce fragment de bouclier, un féroce lézard des glaces ancestral apparaît soudain et se précipite sur vous.~
+@129 = ~Mon père ne te le pardonnera jamais !~
+@130 = ~Aïe ! Ça fait mal ! Que fais-tu ?~
+@131 = ~Tu ne ripostes pas ? Hum, quels que soient tes projets, nous verrons bien.~
+
+
+@1000 = ~Ce cimeterre… Je reconnais le travail des elfes du soleil, mais il dégage une aura de rancœur. Ce n'est guère courant. Je peux le rendre encore plus puissant, mais il me faut trois crocs imputrescibles de morts-vivants. Apporte-moi cela et 7 000 pièces d'or, et je m'en chargerai.~
+@1001 = ~Il se trouve que j'en ai. Améliore-le donc.~
+@1002 = ~Laissons tomber. Examine plutôt mes autres affaires.~
+@1003 = ~Voyons ce que tu as d'autre…~
+@1004 = ~Cette lance dans ton sac, j'ai entendu dire que seule une tribu particulière employait ce genre d'arme lors de ses cérémonies. Mais ce peuple a aujourd'hui disparu de ce monde. Je peux encore l'améliorer ; il me faut trois crocs imputrescibles de morts-vivants et 6 000 pièces d'or pour mon travail.~
+@1005 = ~J'ai justement récupéré des dents de morts-vivants. Commençons.~
+@1006 = ~Je n'ai pas encore l'intention de le faire. Continue ton inspection.~
+@1007 = ~Alors, voyons ce qu'il y a d'autre…~
+@1008 = ~Oh, je reconnais ce marteau. Il appartenait à un pirate de la pire espèce. On raconte qu'il a abandonné son ancien métier par la suite. J'espère qu'il est mort. Pour renforcer cette arme redoutable, il me faut trois crocs imputrescibles de morts-vivants et 5 000 pièces d'or pour la main-d'œuvre.~
+@1009 = ~C'est un prix tout à fait honnête. Voici les matériaux que tu demandes.~
+@1010 = ~Pas pour le moment. Regarde si tu trouves autre chose.~
+@1011 = ~Laisse-moi fouiller encore un peu dans ton sac…~
+@1012 = ~Cette cotte de mailles… Je reconnais sans peine l'ouvrage d'un confrère. Elle possède de puissantes propriétés, mais tous les artisans n'ont pas le même savoir-faire, et je peux encore l'améliorer. Il me faut trois crocs imputrescibles de morts-vivants. Tu vois de quoi je parle ? Et 5 000 pièces d'or, bien entendu.~
+@1013 = ~J'ai les matériaux que tu demandes. Voyons de combien tu surpasses ce forgeron.~
+@1014 = ~Pas cette fois. Tu peux examiner mes autres affaires.~
+@1015 = ~Tu finiras bien par apprécier la différence. Alors, continuons à chercher.~
+
+
+@10000 = ~Un nouvel emploi pour la dompteuse
+
+Éleni était dompteuse pour le compte du nain Noratu, mais elle a perdu son emploi peu après son arrivée à Franc-Marché. Je lui ai promis de l'aider à trouver un nouveau travail. Je devrais d'abord demander à Noratu ce qu'il en pense.~
+
+@10001 = ~Un remède de toute urgence
+
+J'ai rencontré Palamir, une petite-personne malade. Elle souffre d'un rhume qui ne veut pas guérir. Je lui ai promis de solliciter l'aide de l'érudite Givenchy, qui se trouve peut-être à l'hôtel de ville.~
+
+@10002 = ~Un remède de toute urgence
+
+J'ai enfin obtenu que l'érudite Givenchy m'aide à guérir le rhume de la petite-personne Palamir. Mais elle m'a demandé de partir en forêt à la recherche de suc de myconide. C'est vraiment répugnant.~
+
+@10003 = ~Un remède de toute urgence
+
+J'ai rapporté le flacon de suc de myconide et Givenchy en a préparé un remède. Il me reste à retrouver Palamir.~
+
+@10004 = ~Un remède de toute urgence
+
+Le remède de Givenchy a fonctionné et Palamir a retrouvé son état normal. Il semble qu'elle se soit psychologiquement identifiée à son amie, morte de froid en montagne. Voilà pourquoi elle avait froid sans cesse.~
+
+@10005 = ~Redonner confiance au barde
+
+Le barde de l'auberge de Noratu traverse une mauvaise passe. Il ne parvient plus à composer des poèmes aussi émouvants qu'autrefois. Je lui ai promis d'aller voir à la taverne de Vyatri, où il se trouve peut-être quelqu'un qui a connu les mêmes difficultés.~
+
+@10006 = ~Redonner confiance au barde
+
+La barde de la taverne de Vyatri m'a conseillé de changer d'instrument. Des trolls de la forêt proche de Franc-Marché posséderaient un bois précieux dont on pourrait tirer un excellent instrument de musique.~
+
+@10007 = ~Redonner confiance au barde
+
+L'érudite Givenchy a fabriqué une élégante flûte avec le bois de catalpa que j'avais trouvé. Franc-Marché a décidément beaucoup de chance de compter une telle personne parmi ses habitants. Je dois maintenant retrouver le barde Elf.~
+
+@10008 = ~Redonner confiance au barde
+
+Elf est ravi de la sonorité de la flûte de catalpa. Il semble qu'elle l'accompagnera dans cette nouvelle étape de sa vie. Cela me réjouit de voir ce barde renouer avec sa vocation.~
+
+@10009 = ~Une cour sans scrupules
+
+À l'auberge de Noratu, j'ai rencontré un individu aux allures de noble qui cherche à séduire une belle dame amnésique. Il voudrait que je lui procure de la bile de serpent pour soigner cette amnésie. Il a insisté pour que je trouve un serpent venimeux vivant dans les collines d'Umar.~
+
+@10010 = ~Une cour sans scrupules
+
+J'ai enfin trouvé la « bile de serpent » adéquate. Deltu l'a mélangée à du vin rouge et m'a demandé de le servir à Lélia. J'ai fait ce qu'il me demandait, car j'aimerais aussi voir ce qu'il va se passer.~
+
+@10011 = ~Une cour sans scrupules
+
+J'ai enfin trouvé la « bile de serpent » adéquate. Deltu l'a mélangée à du vin rouge et m'a demandé de le servir à Lélia. Qui donc se plierait aux exigences d'un tel individu ? Je me prépare à lui faire boire sa propre médecine.~
+
+@10012 = ~Une cour sans scrupules
+
+Lélia n'a pas bu le verre de vin rouge. Elle semble indifférente aux attentions de Deltu. J'ai tué un prince yuan-ti innocent à cause de cette histoire ridicule. Le pauvre n'y était vraiment pour rien.~
+
+@10013 = ~Une cour sans scrupules
+
+Deltu a bu à son insu le vin rouge mélangé à la bile de yuan-ti. Il semble à présent avoir perdu la raison. Peut-être cette substance est-elle incapable de rendre la mémoire et endommage-t-elle au contraire l'esprit.~
+
+@10014 = ~Un nouvel emploi pour la dompteuse
+
+Le nouveau travail que Noratu réserve à Éleni consiste à aménager le niveau inférieur de l'auberge. Me voilà également impliqué dans ce projet : Noratu a besoin que je lui procure des matériaux de construction à la forge. S'adresser à la femme du forgeron, ne pas l'oublier… Fort bien.~
+
+@10015 = ~Un nouvel emploi pour la dompteuse
+
+Malgré quelques complications, j'ai enfin obtenu à la forge de Franc-Marché les matériaux de construction que Noratu réclamait. Il est temps de retourner le lui annoncer.~
+
+@10016 = ~Un nouvel emploi pour la dompteuse
+
+J'ai remis les matériaux de construction à Noratu. Il s'est lancé dans l'aménagement du niveau inférieur de l'auberge, et Éleni a trouvé un nouveau travail. Ils pensent obtenir de premiers résultats dans deux jours. Noratu m'a invité à revenir les voir à ce moment-là. Je ferais bien de m'en souvenir.~
+
+@10017 = ~Une exploration inattendue
+
+Noratu et Éleni semblent avoir découvert quelque chose d'extraordinaire sous leur auberge. Ils me confient à présent une lourde tâche : explorer cet endroit dont ils ignorent tout. Depuis mon départ de Château-Suif, les aventures les plus improbables ne cessent de me poursuivre.~
+
+@10018 = ~Une exploration inattendue
+
+J'ai découvert un immense complexe sous l'auberge et j'y ai rencontré un esprit. J'ai décidé d'élucider les secrets de ce lieu. Selon l'esprit, seul le sang de ceux à qui ces lieux appartenaient peut briser le sceau, et il existe une telle personne en ville. Mais qui dois-je donc chercher ?~
+
+@10019 = ~Une exploration inattendue
+
+J'ai retrouvé l'érudite Givenchy. Elle m'a raconté l'histoire d'une tribu d'elfes du soleil et celle de Franc-Marché. D'après ses dires, un immense secret sommeille sous l'auberge de Noratu. Givenchy m'a donné une fiole de sang qui devrait me permettre de pénétrer dans les souterrains.~
+
+@10020 = ~Une exploration inattendue
+
+Le sang que m'a donné Givenchy a produit son effet. Les colosses gardiens ont réagi à ma présence et ont enfin ouvert l'accès aux profondeurs. Cette exploration inattendue ne s'arrête pas là.~
+
+@10021 = ~Les secrets d'une tribu disparue
+
+D'après l'érudite Givenchy, une tribu d'elfes du soleil occupait autrefois cette région et les secrets de son passé sont enfouis sous l'auberge de Noratu. Quoi qu'il m'y attende, je dois faire de mon mieux pour élucider cette histoire.~
+
+@10022 = ~Les secrets d'une tribu disparue
+
+Je me suis enfoncé plus profondément dans le complexe souterrain et j'ai découvert qu'il s'agissait du lieu de sépulture de la tribu Annar. Ces elfes du soleil ont réduit en esclavage puis tué un grand nombre de personnes. Il y a partout des autels sacrificiels et des ossements. Je dois poursuivre mon enquête.~
+
+@10023 = ~Les secrets d'une tribu disparue
+
+Cette immense nécropole abrite également les sépultures des dirigeants de la tribu Annar. Leur reine y repose elle aussi. L'esprit de la jeune fille n'est autre que l'enfant de cette reine. La porte qui mène au terme de mon exploration est ouverte : il est temps d'en finir.~
+
+@10024 = ~Les secrets d'une tribu disparue
+
+J'ai tué le dernier survivant de cette nécropole souterraine : le compagnon de la reine et père de l'esprit de la jeune fille. Je dois trouver le phylactère de cette demi-liche. Seule la lave brûlante peut le détruire définitivement.~
+
+@10025 = ~Les secrets d'une tribu disparue
+
+J'ai détruit le phylactère de Cropsy, et le malheureux survivant a enfin trouvé le repos. Après d'innombrables années, l'histoire de la tribu des elfes du soleil Annar a enfin pris fin. Je devrais maintenant faire part à Givenchy du résultat de mon enquête.~
+
+@10026 = ~Le pauvre esprit sans maître
+
+J'ai découvert dans la nécropole souterraine de la tribu Annar l'esprit d'un chien de chasse qui attend désespérément. Son maître est certainement mort depuis longtemps. Je devrais trouver un moyen de libérer cette pauvre petite créature.~
+
+@10027 = ~Le pauvre esprit sans maître
+
+J'ai rapporté à l'esprit du chien de chasse ses propres ossements, ou peut-être ceux d'un de ses compagnons. Quoi qu'il en soit, un noble Annar avait emmené son animal dans la chambre intérieure de la nécropole, provoquant ainsi la tragédie d'une autre créature innocente.~
+
+@10028 = ~Les secrets d'une tribu disparue
+
+Comme je m'y attendais, Givenchy est la dernière héritière de la lignée Annar. Elle est également l'autre enfant de la reine. J'ai élucidé tous les secrets du complexe souterrain. L'histoire des elfes Annar s'est éteinte, et une telle histoire n'aurait jamais dû se perpétuer.~
+
+@10029 = ~Mettre fin au triste destin de l'esclave
+
+J'ai découvert dans le complexe souterrain le fantôme d'un esclave qui continue d'accomplir les tâches qui lui incombaient de son vivant. Je devrais trouver un moyen de l'en libérer.~
+
+@10030 = ~Mettre fin au triste destin de l'esclave
+
+J'ai retrouvé la main tranchée de l'esclave, preuve que ce nain était mort depuis fort longtemps. En voyant cette preuve, le surveillant des esclaves a enfin trouvé le repos.~
+
+@10031 = ~Restaurer la Protection des ancêtres
+
+J'ai trouvé dans les tombeaux du complexe souterrain deux fragments qui semblent provenir d'un bouclier brisé. Je pourrais interroger un esprit susceptible de le reconnaître, puis voir s'il existe un moyen de le réparer.~
+
+@10032 = ~Restaurer la Protection des ancêtres
+
+Le nain Noratu semble reconnaître les deux fragments. Il a accepté de m'aider à réparer le bouclier, mais je dois d'abord obtenir de la femme du forgeron de la colle de Desha.~
+
+@10033 = ~Restaurer la Protection des ancêtres
+
+J'ai obtenu la colle de Desha auprès de la femme du forgeron. À ma grande surprise, ce forgeron n'a jamais vraiment voix au chapitre devant son épouse.~
+
+@10034 = ~Restaurer la Protection des ancêtres
+
+Noratu n'a pas réussi à réparer le bouclier avec la colle. Une force qui habite cet objet semble s'opposer à ses efforts. Le nain en a entendu une étrange voix. Il n'a pu que me confier le résultat de son travail pour voir ce que je pourrais faire.~
+
+@10035 = ~Restaurer la Protection des ancêtres
+
+J'ai anéanti l'antique puissance maléfique qui se cachait dans ce bouclier. À l'instant où l'avatar de la volonté des ancêtres a disparu, le bouclier a émis une lumière éblouissante. Il doit avoir recouvré toute sa puissance d'autrefois.~
+
+@10036 = ~Un autre emploi pour Éleni
+
+Comme l'auberge de Noratu ne peut plus être agrandie, Éleni a décidé d'y travailler comme serveuse, mais il lui faut une tenue appropriée. Je pourrais demander à Ulma, à la taverne de Vyatri, si elle peut l'aider.~
+
+@10037 = ~Un autre emploi pour Éleni
+
+J'ai trouvé la serveuse, qui me demande d'aller au cimetière de Franc-Marché après la tombée de la nuit pour régler le compte d'un créancier qui la suit partout. Un acte de bonté ne fait décidément qu'attirer d'autres ennuis.~
+
+@10038 = ~Un autre emploi pour Éleni
+
+C'est Ulma elle-même qui dilapide la fortune. Elle m'a trompé pour me faire tuer son oncle, devenu un mort-vivant. Quel que fût leur différend, j'ai maintenant obtenu la tenue de serveuse.~
+
+@10039 = ~Un autre emploi pour Éleni
+
+Cette fois, Éleni semble enfin avoir trouvé sa place dans l'auberge. Elle paraît s'accommoder de son travail de serveuse. Mais quant à la tenue… pour le moment, elle n'envisage de la porter que lorsque personne ne sera là. Soit.~
+
+@10040 = ~Le gagne-pain de Given le poissonnier
+
+J'ai rencontré au marché de Franc-Marché Given le poissonnier, qui faisait grise mine. Il espère que je pourrai me renseigner auprès des tavernes et auberges de la ville pour savoir si leurs cuisines ont besoin de poisson frais.~
+
+@10041 = ~Le gagne-pain de Given le poissonnier
+
+Le nain de l'auberge de Noratu a accepté le poisson frais de Given, mais la qualité de sa marchandise ne semble pas suffisante pour qu'il devienne son fournisseur attitré. Je dois lui en faire part.~
+
+@10042 = ~Le gagne-pain de Given le poissonnier
+
+Given m'a expliqué qu'il pourrait améliorer la qualité de sa marchandise en pêchant un poisson de choix, le béryx. Mais seul un ver charognard juteux vivant près des ruisseaux des collines d'Umar peut lui servir d'appât. Je vais tâcher de lui en procurer.~
+
+@10043 = ~Le gagne-pain de Given le poissonnier
+
+J'ai rapporté à Given de la chair de ver charognard juteux. Il lui faut une journée pour aller pêcher du béryx. Je pourrai revenir demain pour voir ce qu'il a pris.~
+
+@10044 = ~Le gagne-pain de Given le poissonnier
+
+Given a enfin conclu un accord commercial avec Noratu et deviendra le fournisseur attitré de l'auberge. Le béryx est effectivement un poisson de très grande qualité.~
+
+@10045 = ~Une juste vengeance
+
+Après les tentatives de séduction de Deltu, j'ai décidé d'accéder également à la demande de Lélia. Elle me propose de dérober la bague de fiançailles de Deltu. J'aurais dû me douter que cet individu ne serait pas fidèle en amour.~
+
+@10046 = ~Une juste vengeance
+
+J'ai obtenu la bague de fiançailles de Deltu. Je dois avouer que l'opération fut fort plaisante. Il est temps de la rapporter à Lélia pour découvrir ce qu'elle compte en faire.~
+
+@10047 = ~Une juste vengeance
+
+J'ai vu une femme « amnésique » se jouer avec une facilité déconcertante de deux jeunes nobles. Force m'est de reconnaître que Lélia est particulièrement habile. Heureusement qu'elle me fait confiance.~

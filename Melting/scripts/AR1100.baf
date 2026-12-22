@@ -1,0 +1,12 @@
+IF
+Exists(Player1)
+Global("dtyufan","GLOBAL",3)
+Global("dtareachong","AR1100",0)
+THEN
+RESPONSE #100
+SetGlobal("dtareachong","AR1100",1)
+CreateCreature("dtchgzi",[2573.1242],0)
+CreateCreature("dtchgzi",[2545.1306],0)
+CreateCreature("dtchgzi",[2643.1304],0)
+Continue()
+END

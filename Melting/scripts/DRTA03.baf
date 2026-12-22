@@ -1,0 +1,16 @@
+IF
+Exists(Player1)
+Global("dtarea03","drta03",0)
+THEN
+RESPONSE #100
+TextScreen("DTHTXT")
+CloseDoor("DRTA03DOOR1")
+TriggerActivation("Todt04",FALSE)
+CreateCreature("dthaizi",[672.465],0)
+SetGlobal("dtarea03","drta03",1)
+Explore()
+Continue()
+END
+
+
+

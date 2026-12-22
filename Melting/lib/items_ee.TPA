@@ -1,0 +1,238 @@
+
+COPY ~Melting/items/dtptiye.itm~ ~override~
+  SAY NAME1 @0
+  SAY NAME2 @0
+  SAY DESC  @1
+
+COPY ~Melting/items/dtgunpa.itm~ ~override~
+  SAY NAME2 @2
+  SAY DESC  @3
+
+COPY ~Melting/items/dtptiy1.itm~ ~override~
+  SAY NAME1 @4
+  SAY NAME2 @4
+  SAY DESC  @5
+
+COPY ~Melting/items/dtmutou.itm~ ~override~
+  SAY NAME1 @6
+  SAY NAME2 @6
+  SAY DESC  @7
+
+COPY ~Melting/items/dtshudi.itm~ ~override~
+  SAY NAME1 @8
+  SAY NAME2 @8
+  SAY DESC  @9
+
+COPY ~Melting/items/dtmuqin.itm~ ~override~
+  SAY NAME1 @10
+  SAY NAME2 @10
+  SAY DESC  @11
+
+COPY ~Melting/items/dtxinza.itm~ ~override~
+  SAY NAME1 @12
+  SAY NAME2 @12
+  SAY DESC  @13
+
+COPY ~Melting/items/dtshexl.itm~ ~override~
+  SAY NAME2 @14
+  SAY DESC  @15
+
+COPY ~Melting/items/dtcanti.itm~ ~override~
+  SAY NAME1 @16
+  SAY NAME2 @16
+  SAY DESC  @17
+
+COPY ~Melting/items/dtcant2.itm~ ~override~
+  SAY NAME1 @60
+  SAY NAME2 @60
+  SAY DESC  @61
+
+COPY ~Melting/items/dtchcai.itm~ ~override~
+  SAY NAME1 @18
+  SAY NAME2 @18
+  SAY DESC  @19
+
+COPY ~Melting/items/dtchuiz.itm~ ~override~
+  SAY NAME2 @20
+  SAY DESC  @21
+
+COPY ~Melting/items/dtcaili.itm~ ~override~
+  SAY NAME1 @22
+  SAY NAME2 @22
+  SAY DESC  @23
+
+COPY ~Melting/items/dtwydpg.itm~ ~override~
+  SAY NAME2 @24
+  SAY DESC  @25
+
+COPY ~Melting/items/dtxueye.itm~ ~override~
+  SAY NAME1 @26
+  SAY NAME2 @26
+  SAY DESC  @27
+
+COPY ~Melting/items/dtzhito.itm~ ~override~
+  SAY NAME1 @28
+  SAY NAME2 @28
+  SAY DESC  @29
+
+COPY ~Melting/items/dtzhihu.itm~ ~override~
+  SAY NAME2 @30
+  SAY DESC  @31
+
+COPY ~Melting/items/dtgutou.itm~ ~override~
+  SAY NAME1 @32
+  SAY NAME2 @32
+  SAY DESC  @33
+
+COPY ~Melting/items/dttssuo.itm~ ~override~
+  SAY NAME2 @34
+  SAY DESC  @35
+
+COPY ~Melting/items/dtyaosh.itm~ ~override~
+  SAY NAME1 @36
+  SAY NAME2 @36
+  SAY DESC  @37
+
+COPY ~Melting/items/dtshuji.itm~ ~override~
+  SAY NAME1 @38
+  SAY NAME2 @38
+  SAY DESC  @39
+
+COPY ~Melting/items/dtwanda.itm~ ~override~
+  SAY NAME2 @40
+  SAY DESC  @41
+
+COPY ~Melting/items/dtxiazi.itm~ ~override~
+  SAY NAME2 @42
+  SAY DESC  @43
+
+COPY ~Melting/items/dtrenya.itm~ ~override~
+  SAY NAME1 @44
+  SAY NAME2 @44
+  SAY DESC  @45
+
+COPY ~Melting/items/dtgougt.itm~ ~override~
+  SAY NAME1 @46
+  SAY NAME2 @46
+  SAY DESC  @47
+
+COPY ~Melting/items/dthuash.itm~ ~override~
+  SAY NAME1 @48
+  SAY NAME2 @48
+  SAY DESC  @49
+
+COPY ~Melting/items/dtchmao.itm~ ~override~
+  SAY NAME2 @50
+  SAY DESC  @51
+
+COPY ~Melting/items/dttouku.itm~ ~override~
+  SAY NAME2 @52
+  SAY DESC  @53
+
+COPY ~Melting/items/dtwandd.itm~ ~override~
+  SAY NAME2 @54
+  SAY DESC  @55
+
+COPY ~Melting/items/dtchmaa.itm~ ~override~
+  SAY NAME2 @56
+  SAY DESC  @57
+
+COPY ~Melting/items/dtchuii.itm~ ~override~
+  SAY NAME2 @58
+  SAY DESC  @59
+
+COPY ~Melting/items/dtriji01.itm~ ~override~
+  SAY NAME1 @62
+  SAY NAME2 @62
+  SAY DESC  @63
+
+COPY ~Melting/items/dtriji02.itm~ ~override~
+  SAY NAME1 @64
+  SAY NAME2 @64
+  SAY DESC  @70
+
+COPY ~Melting/items/dtriji03.itm~ ~override~
+  SAY NAME1 @65
+  SAY NAME2 @65
+  SAY DESC  @71
+
+COPY ~Melting/items/dtriji04.itm~ ~override~
+  SAY NAME1 @66
+  SAY NAME2 @66
+  SAY DESC  @72
+
+COPY ~Melting/items/dtriji05.itm~ ~override~
+  SAY NAME1 @67
+  SAY NAME2 @67
+  SAY DESC  @73
+
+COPY ~Melting/items/dtfench.itm~ ~override~
+  SAY NAME1 @68
+  SAY NAME2 @68
+  SAY DESC  @69
+
+COPY ~Melting/items/dtdunup.itm~ ~override~
+  SAY NAME1 @74
+  SAY NAME2 @74
+  SAY DESC  @75
+
+COPY ~Melting/items/dtdundn.itm~ ~override~
+  SAY NAME1 @74
+  SAY NAME2 @74
+  SAY DESC  @75
+
+COPY ~Melting/ee/dtdunpai.itm~ ~override~
+  SAY NAME2 @76
+  SAY DESC  @77
+
+COPY ~Melting/items/dtjiaos.itm~ ~override~
+  SAY NAME1 @78
+  SAY NAME2 @78
+  SAY DESC  @79
+
+COPY ~Melting/items/dtdunpa.itm~ ~override~
+  SAY NAME1 @80
+  SAY NAME2 @80
+  SAY DESC  @81
+  APPEND ~ItemDial.2da~ ~dtdunpa    5689    dtdunpa~
+
+COPY ~Melting/items/dtaious.itm~ ~override~
+  SAY NAME2 @82
+  SAY DESC  @83
+
+COPY ~Melting/items/dtdaizi.itm~ ~override~
+  SAY NAME2 @84
+  SAY DESC  @85
+
+COPY ~Melting/items/dtfyifu.itm~ ~override~
+  SAY NAME1 @86
+  SAY NAME2 @86
+  SAY DESC  @87
+
+COPY ~Melting/items/dtlanyu.itm~ ~override~
+  SAY NAME1 @88
+  SAY NAME2 @88
+  SAY DESC  @89
+
+COPY ~Melting/items/dtchrou.itm~ ~override~
+  SAY NAME1 @90
+  SAY NAME2 @90
+  SAY DESC  @91
+
+COPY ~Melting/items/dtwangy.itm~ ~override~
+  SAY NAME1 @92
+  SAY NAME2 @92
+  SAY DESC  @93
+
+COPY ~Melting/items/dtzhuan.itm~ ~override~
+  SAY NAME1 @94
+  SAY NAME2 @94
+  SAY DESC  @95
+
+COPY ~Melting/items/dtaltwea.itm~ ~override~
+  SAY NAME2 @96
+  SAY DESC  @97
+
+COPY ~Melting/items/dtaltwee.itm~ ~override~
+  SAY NAME2 @98
+  SAY DESC  @99

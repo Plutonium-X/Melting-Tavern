@@ -1,0 +1,54 @@
+IF
+Global("dtarea04","AR2000",0)
+THEN
+RESPONSE #100
+SetGlobal("dtarea04","AR2000",1)
+AddMapNote([1556.1680],@1)
+CreateCreature("dtyufan",[1008.2662],1)
+Continue()
+END
+
+
+IF
+Global("dtyufan","GLOBAL",4)
+GlobalTimerExpired("dtyufanhi","GLOBAL")
+THEN
+RESPONSE #100
+SetGlobal("dtyufan","GLOBAL",5)
+CreateCreature("dtyufan",[1008.2662],1)
+Continue()
+END
+
+
+IF
+TimeOfDay(NIGHT)
+Global("dtzhifu","GLOBAL",2)
+Global("dtjiangshi","AR2000",0)
+THEN
+RESPONSE #100
+SetGlobal("dtjiangshi","AR2000",1)
+CreateCreature("dtjiang",[2935.320],0)
+Continue()
+END
+
+
+IF
+TimeOfDay(DAY)
+Global("dtzhifu","GLOBAL",2)
+Global("dtjiangshi","AR2000",1)
+THEN
+RESPONSE #100
+ActionOverride("dtjiang",DestroySelf())
+SetGlobal("dtjiangshi","AR2000",0)
+Continue()
+END
+
+
+IF
+NumDead("dtjiang",1)
+Global("dtzhifu","GLOBAL",2)
+THEN
+RESPONSE #100
+SetGlobal("dtzhifu","GLOBAL",3)
+Continue()
+END

@@ -1,0 +1,22 @@
+IF
+Exists(Player1)
+Global("dtarea07","drta07",0)
+THEN
+RESPONSE #100
+SetGlobal("dtarea07","drta07",1)
+CreateCreature("dtfuqin",[460.530],1)
+Explore()
+Continue()
+END
+
+
+IF
+NumDead("dtbanwy",1)
+Global("dtarea07","drta07",3)
+THEN
+RESPONSE #100
+SetGlobal("dtarea07","drta07",4)
+SetGlobal("dthaizi","GLOBAL",12)
+Continue()
+END
+
