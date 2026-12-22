@@ -1,4 +1,4 @@
-# taverne du creuset
+# Taverne du creuset
 
 Une nouvelle taverne à ouvert ses portes à franc-marché. Son propriétaire a une grande quête à vous proposer. Elle inclut :
 - 2 nouveaux lieux accessibles : l'Auberge du Creuset et un complexe souterrain.
